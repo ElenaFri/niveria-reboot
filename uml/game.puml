@@ -1,0 +1,152 @@
+@startuml
+'https://plantuml.com/class-diagram   
+scale 0.6
+
+package application {
+     class TheApp {
+     
+     }
+
+}
+package controller {
+    package a {
+       class A1 {
+
+       }
+       class A2 {
+
+       }
+       class A3 {
+
+       }
+    }   
+
+    package timeline
+    {
+       abstract class Scenario {
+
+       }
+       class Scenario1 extends Scenario {
+
+       }
+       class Scenario2 extends Scenario {
+
+       }
+       class TimeManagement {
+
+       }
+       class Tutorial {
+
+       }
+    }
+    
+    package observer {
+	   class XObserver {
+
+	   }
+	   class YObserver {
+	   
+	   }
+	   class ZObserver {
+
+	   }
+	}
+}
+
+package model {
+	package x {
+		class X1 {
+
+		}
+		class X2 {
+
+		}
+		class X3 {
+
+		}
+	}
+
+   package y {
+		   class Y1 {
+
+		   }
+		   class Y2 {
+
+		   }
+		   class Y3 {
+
+		   }
+   }
+   
+   package material {
+       class B {
+       
+       }
+		
+	   class C {
+       
+       }
+       
+       class D {
+       
+       }
+   }
+}
+
+   
+package data {
+   class R {
+   
+   }	
+}
+
+package view {
+	package b {
+	   class B1 {
+       
+       }
+		
+	   class B2 {
+       
+       }
+       
+       class B3 {
+       
+       }
+    }
+    
+    package c {
+	   class C1 {
+       
+       }
+		
+	   class C2 {
+       
+       }
+       
+       class C3 {
+       
+       }
+    }     
+       
+}
+
+
+'Modèle utilise data'
+model ..> data
+
+'Controller manipule le modèle'
+controller ...> model
+
+
+'Vue utilise controller'
+view ...> controller
+
+'...et model aussi'
+view ...> model
+
+TheApp ...> view
+
+
+
+@enduml
