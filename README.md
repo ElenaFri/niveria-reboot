@@ -60,11 +60,11 @@ _qqq_
 
 _qqq_
 
-##### Scénario 2 : Rénover le campus
+##### Scénario 2
 
 _qqq_
 
-##### Scénario 3 : Viser l'excellence
+##### Scénario 3
 
 _qqq_
 
