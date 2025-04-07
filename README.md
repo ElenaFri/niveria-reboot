@@ -1,7 +1,7 @@
 # T4
 
 - Nom du groupe : Les Blueprintables
-- Membres du groupe : [Elena FRISON](https://git.unistra.fr/e.frison), [Martin FRISON](https://git.unistra.fr/martin.frison), _à compléter_
+- Membres du groupe : [Fahri CETINKAYA](https://git.unistra.fr/fcetinkaya), [Yasmine CHETTATI](https://git.unistra.fr/ychettati), [Elena FRISON](https://git.unistra.fr/e.frison), [Martin FRISON](https://git.unistra.fr/martin.frison)
 
 ## Présentation du projet
 
