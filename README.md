@@ -2,77 +2,51 @@
 
 - Nom du groupe : Les Blueprintables
 - Membres du groupe : [Fahri CETINKAYA](https://git.unistra.fr/fcetinkaya), [Yasmine CHETTATI](https://git.unistra.fr/ychettati), [Elena FRISON](https://git.unistra.fr/e.frison), [Martin FRISON](https://git.unistra.fr/martin.frison)
+- Liens vers les évaluations T4 :
+  - lien 1
+  - lien 2
+  - ...
 
 ## Présentation du projet
 
-_quantum quest_
+Présentation globale en une phrase.
 
 ### Captures d'écran
 
-_qqq_
-
-### Installation et exécution
-
-_qqq_
-
-#### Windows
-
-_qqq_
-
-#### Linux
-
-_qqq_
+### Procédures d'installation et d'exécution
 
 ## Cahier des charges
 
-### Objectifs pédagogiques généraux
+Pour un exemple de ce qui est attenu, voir https://gitlab.unistra.fr/T234/t4-exemple
 
-_qqq_
+### Objectifs pédagogiques
 
-### Objectifs pédagogiques avancés
+Identifier 1 à 3 objectifs, avec un titre et une explication d'une phrase.
 
-_qqq_
+#### Objectifs pédagogiques avancés 
 
-####  Références
+Pareil, mais qui nécessite plus de developpement.
 
-- _qqq_
-- _qqq_
+#### Références
 
 ### Description des fonctionnalités
 
-#### Simulation
+Les sous-sections suivantes sont données à titre indicatif et peuvent être changées.
 
-_qqq_
+#### Simulation
 
 #### Interface
 
-_qqq_
-
 #### Actions du joueur
 
-_qqq_
+### Scénarios
 
-#### Scénarios
-
-_qqq_
-
-##### Scénario 1
-
-_qqq_
-
-##### Scénario 2
-
-_qqq_
-
-##### Scénario 3
-
-_qqq_
+Si pertinent, décrire les scénarios possibles. Possibilité de décrire pas à pas un scénario.
 
 ### Contraintes de développement
 
-_qqq_
+Tout ce qui doit encadrer le développement.
 
-### Amélioratons possibles 
+### Fonctionnalités et scénarios avancés
 
-- _qqq_
-- _qqq_
+Pareil, mais qui nécessite plus de developpement.
