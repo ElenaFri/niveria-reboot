@@ -28,26 +28,49 @@ Fin :
 
 ### Procédures d'installation et d'exécution
 
+
+
 ## Cahier des charges
 
 ### Objectifs pédagogiques
 
-Les objectifs pédagogiques consistent à permettre de comprendre au joueur, qui découvre probablement tout ce qui concerne l'Antarctique et les projets scientifiques français ou internationaux qui y sont menés :
+Les objectifs pédagogiques consistent à sensibiliser le joueur, qui découvre probablement tout ce qui concerne l'Antarctique et les projets scientifiques français ou internationaux qui y sont menés, aux idées suivantes :
  
-- **L'architecture de la station n'est pas accessoire, elle permet d'améliorer considérablement les conditions de vie dans un milieu hostile'** nécessitant :
-	- Une adaptation aux conditions physiques et climatiques extrêmes, à l''enfermement, à l'isolement, à un manque d'intimité flagrant (chambre, douche, WC, canapé du salon), aux conflits qui émergent sur des bases personnelles ou communautaires...
-- **L'architecture de la station devrait pallier les problèmes existants, qui impactent déjà le quotidien des résidents** :
-	- Manque d'espace de vie, absence d'insonorisation dans les chambres et les laboratoires, mauvaise isolation thermique des passerelles et contraste de températures, difficultés pour faire une sieste, places insuffisantes à la cantine ; difficultés pour partager l'espace commun...
-- **L'architecture de la station devrait évoluer avec l'évolution des mentalités** :
-	- À l'heure qu'il est, les besoins spécifiques des femmes devraient encore être pris en considération pour quiconque conçoit l'intérieur d'une station polaire (toilettes adaptées, produits hygiéniques, éventuellement espaces d'intimité pour mieux vivre les problèmes dus au cycle hormonal...)
-- **Des mesures concrètes peuvent être prises pour mieux aménager l'espace de vie, remettant l'humain au centre de la conception architecturale'** :
-	- Choix de couleurs et de matériaux ;
-	- Ajustement de la lumière artificielle ;
-	- Meilleure organisation des espaces de loisirs.
+- **Contrairement à ce qu'on pourrait imaginer, le travail d'un architecte est essentiel dans une station polaire.**
+	- Chaque détail architectural détermine la survie et la productivité dans les conditions extrêmes qui y règnent.
+- **On peut et on doit humaniser la recherche dans les milieux hostiles comme l'Antarctique.**
+	- Une conception centrée sur l'humain est bénéfique pour les équipes aussi bien que pour la qualité des travaux réalisés.
+- **L'architecture polaire préfigure les habitats extraterrestres.**
+	- Les solutions élaborés ici peuvent servir de prototype pour de futures bases lunaires ou martiennes.
 
 #### Objectifs pédagogiques avancés 
 
-Pareil, mais qui nécessite plus de developpement.
+- **L'architecture de la station n'est pas accessoire, elle permet d'améliorer considérablement les conditions de vie dans un milieu hostile** nécessitant une adaptation :
+	- aux conditions physiques et climatiques extrêmes,
+	- à l''enfermement,
+	- à l'isolement,
+	- à un manque d'intimité flagrant (chambre, douche, WC, canapé du salon), 
+	- aux conflits qui se déclenchent pour des raisons personnelles ou communautaires ;
+- **L'architecture de la station devrait pallier les problèmes existants, qui impactent déjà le quotidien des résidents** :
+	- manque d'espace de vie, 
+	- absence d'insonorisation dans les chambres et les laboratoires, 
+	- mauvaise isolation thermique des passerelles et contraste de températures,
+	- difficultés de faire une sieste, 
+	- manque de places à la cantine,
+	- difficultés pour partager l'espace commun ;
+- **L'architecture de la station devrait évoluer avec l'évolution des mentalités** :
+	- À l'heure qu'il est, les besoins spécifiques des femmes devraient encore être pris en considération pour quiconque conçoit l'intérieur d'une station polaire
+		- toilettes adaptées, 
+		- produits hygiéniques,
+		- éventuellement espaces d'intimité pour mieux vivre les problèmes dus au cycle hormonal ou pour faire face à des problèmes de harcèlement;
+- **Des mesures concrètes peuvent être prises pour mieux aménager l'espace de vie, remettant l'humain au centre de la conception architecturale** :
+	- choix de couleurs et de matériaux,
+	- ajustement de la lumière artificielle,
+	- meilleure organisation des espaces de loisirs ;
+- **Les conditions physiques en Antarctiques étant proches de celles de la Lune, les stations antarctiques servent de laboratoires aux recherches spatiales** :
+	- recyclage,
+	- pressurisation,
+	- gestion de l'isolement.
 
 #### Références
 
