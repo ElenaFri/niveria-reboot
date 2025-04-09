@@ -22,5 +22,3 @@ func lancer_jeu(index_reponse: int) -> void:
 		get_tree().change_scene_to_file("res://res/scenes/MainGame.tscn")
 	else:
 		BulleGestion.send_message("Vous avez décliné la mission. Dommage, les chercheurs resteront frigorifiés.", true)
-		# Optionnel : retour menu ou quitter
-		get_tree().quit()
