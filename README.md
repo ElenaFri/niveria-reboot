@@ -28,9 +28,29 @@ Fin :
 
 ### Procédures d'installation et d'exécution
 
+Plusieurs options sont possibles.
 
+#### Depuis le dépôt 
+
+Appuyez sur le bouton "Fork/Créer une bifurcation" à droite. Une copie indépendante sera créée sur votre compte GitLab, que vous pourrez ensuite cloner sur votre machine :
+
+```
+git clone <url_de_votre_fork>
+```
+
+Si vous optez pour cette solution, assurez-vous d'avoir `git` (même s'il y a de fortes chances qu'il soit déjà installé). 
+
+Une fois l'ensemble des fichiers est téléchargé sur votre machine, vous pourrez ouvrir `project.godot` et lancer le jeu.
+
+Si vous n'avez pas Godot Engine, sachez qu'il s'installe très facilement depuis son b[site officiel](https://godotengine.org/download/s).
+
+#### Depuis l'exécutable
+
+Vous pouvez également télécharger directement le fichier binaire, [pour Linux](niveria-reboot-linux.zip) ou [pour Windows](niveria-reboot-windows.exe).
 
 ## Cahier des charges
+
+Ceci est un _serious game_, ou jeu sérieux, c'est-à-dire, éducatif.
 
 ### Objectifs pédagogiques
 
@@ -96,8 +116,17 @@ Si pertinent, décrire les scénarios possibles. Possibilité de décrire pas à
 
 ### Contraintes de développement
 
-Tout ce qui doit encadrer le développement.
+Ce jeu a été développé avec le moteur [Godot Engine 4](https://godotengine.org/). Certains membres de l'équipe ont travaillé sur une machine Linux, d'autres sur Windows. Nous confirmons que le jeu fonctionne parfaitement sur les deux.
 
-### Fonctionnalités et scénarios avancés
+À noter qu'il s'agit de GDScript (langage natif de Godot), pas de Godot C# (plus lourd et plus difficile à partager, mais c'est le prix à payer pour son universalité).
 
-Pareil, mais qui nécessite plus de developpement.
+Le code, contenu dans le répertoire [game/res/code/](game/res/code/) (modèles et contrôleurs) et [game/interface/](game/interface/) (vues)), est modularisé suivant le patron de conception MVC + Observer.
+
+### Fonctionnalités et scénarios avancés 
+
+- Ce jeu aurait pu être développé en 3D, probablement avec intégration de personnages qui se déplacent (personnels de la station, manchots, yetis, hallucinations...) et d'animations (transports qui roulent, neige - ou plutôt _névé_, qui tombe, aurore australe...) ;
+- Nous partons de l'idée que la station, bien que présumée détruite au lancement du jeu, possède toujours les mêmes modules, dont on n'a pas le droit de varier la forme. On pourrait imaginer un scénario où le joueur la reconstruit vraiment à zéro, un module après l'autre, sur plusieurs années. Par contre, il faudrait que les choix conceptuels adoptés soient réalistes d'un point de vue du génie polaire, techniquement réalisables en réalité ;
+- En l'état, le jeu reflète une vue d'ensemble. Dans une version ultérieure, on pourrait choisir de faire un zoom sur un objectif spécifique de l'architecture polaire, en approfondissant et en proposant des vues détaillée de certaines zone de la carte, voire d'une vue en coupe qui permettrait de réellement visualiser l'intérieur d'un ou de plusieurs modules ;
+- Au lieu de proposer des réponses à choisir dans la liste, mettre à la disposition du joueur une "boîte à outils" qu'il pourra manipuler ;
+- Modéliser la relation humaine dans le jeu : le fait de ne pas avoir le même rapport avec les membres de l'équipe peut le faire avancer ou le freiner, le décourager ou le stimuler ;
+- Ajouter un tableau de bord avec des conditions météorologiques réelles.
