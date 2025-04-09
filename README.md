@@ -1,4 +1,4 @@
-# T4
+ # T4 - NomDuJeu
 
 - Nom du groupe : Les Blueprintables
 - Membres du groupe : [Fahri CETINKAYA](https://git.unistra.fr/fcetinkaya), [Yasmine CHETTATI](https://git.unistra.fr/ychettati), [Elena FRISON](https://git.unistra.fr/e.frison), [Martin FRISON](https://git.unistra.fr/martin.frison)
@@ -9,7 +9,7 @@
 
 ## Présentation du projet
 
-Présentation globale en une phrase.
+Un missile détruit _Concordia_, une **station polaire franco-allemande** implantée à 1000 km de la côte antarctique ; tandis que les gouvernements concernés cherchent une solution à ce scandale géopolitique, vous avez l'occasion de **repenser l'architecture** de la station pour la rendre un minimum confortable pour les chercheurs et les techniciens qui y vivent pendant des mois, dans un milieu naturel extrêmement hostile.
 
 ### Captures d'écran
 
