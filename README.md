@@ -114,13 +114,17 @@ Ce jeu est plus agréable à contrôler avec la souris, à défaut avec le pavé
 
 L'interface du jeu se compose des éléments suivants :
 
+- Une **fenêtre d'accueil**, qui introduit le jeu tout en montrant un vrai paysage de l'Antarctique ;
 - La **vue d'ensemble**, permettant de visualiser la station en entier et d'appréhender les grosses modifications qui s'imposent ;
-- La **barre de statut** en haut de l'écran, qui agrège les indicateurs tels que le budget restant, le confort des personnels et l'état actuel des bâtiments. Au milieu de la barre de statut, un récapitulatif de l'histoire est proposé ; il est mis à jour au fil du temps ;
+- La **barre de statut** en haut de l'écran, qui agrège les indicateurs tels que le budget restant, le confort des personnels et l'état actuel des bâtiments. Au milieu de la barre de statut, un résumé de l'histoire est proposé ; il est mis à jour au fil du temps ;
 - La **vue bâtiment**, qui affiche des informations au clic sur un bâtiment, telles que description, principales caractéristiques techniques (matériaux, technologies), couleurs utilisées, nombre de personnes qui sont rattachées à telle structure ;
 - le **panel d'action**, affichant des suggestions de :
 	- construction,
 	- réaménagement,
-	- réorganisation, selon le choix de l'auteur.
+	- réorganisation, selon le choix de l'auteur ;
+- Les **boutons** permettant de sélectionner la réponse qu'on pense être adaptée et de décrémenter ou incrémenter les valeurs ajustables ;
+- Les **bulles pop-up**, qui fournissent des explications et des informations complémentaires ;
+- Une **fenêtre de fin de partie**, qui donne le récapitulatif des actions menées et affiche le score.
 
 #### Actions du joueur
 
@@ -135,7 +139,6 @@ Au début du jeu, on est en novembre ; il importe de savoir que l'équipe de 80 
 Face à ces défis, l'architecte s'efforcera de rendre le chez-soi provisoire des chercheurs et des techniciens confortable, reposant et, de manière générale, adapté à leurs besoins.
 
 _Reboot_ ta Niveria !
-
 
 ### Contraintes de développement
 
