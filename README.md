@@ -42,7 +42,7 @@ Si vous optez pour cette solution, assurez-vous d'avoir `git` (même s'il y a de
 
 Une fois l'ensemble des fichiers est téléchargé sur votre machine, vous pourrez ouvrir `project.godot` et lancer le jeu.
 
-Si vous n'avez pas Godot Engine, sachez qu'il s'installe très facilement depuis son b[site officiel](https://godotengine.org/download/s).
+Si vous n'avez pas Godot Engine, sachez qu'il s'installe très facilement depuis son [site officiel](https://godotengine.org/download/).
 
 #### Depuis l'exécutable
 
@@ -110,6 +110,18 @@ Les sous-sections suivantes sont données à titre indicatif et peuvent être ch
 
 #### Interface
 
+Ce jeu est plus agréable à contrôler avec la souris, à défaut avec le pavé tactile.
+
+L'interface du jeu se compose des éléments suivants :
+
+- La **vue d'ensemble**, permettant de visualiser la station en entier et d'appréhender les grosses modifications qui s'imposent ;
+- La **barre de statut** en haut de l'écran, qui agrège les indicateurs tels que le budget restant, le confort des personnels et l'état actuel des bâtiments. Au milieu de la barre de statut, un récapitulatif de l'histoire est proposé ; il est mis à jour au fil du temps ;
+- La **vue bâtiment**, qui affiche des informations au clic sur un bâtiment, telles que description, principales caractéristiques techniques (matériaux, technologies), couleurs utilisées, nombre de personnes qui sont rattachées à telle structure ;
+- le **panel d'action**, affichant des suggestions de :
+	- construction,
+	- réaménagement,
+	- réorganisation, selon le choix de l'auteur.
+
 #### Actions du joueur
 
 ### Scénario
@@ -142,4 +154,5 @@ Le code, contenu dans le répertoire [game/res/code/](game/res/code/) (modèles 
 - Modéliser la relation humaine dans le jeu : le fait de ne pas avoir le même rapport avec les membres de l'équipe peut le faire avancer ou le freiner, le décourager ou le stimuler ;
 - Exploiter, dans le scénario du jeu, que la station soit utilisée conjointement par deux nations, la France et l'Allemagne ;
 - Faire alterner les saisons, l'été et l'hiver polaires, avec des adaptations saisonnières de l'aménagement ;
+- Modéliser les déplacements des personnels entre les différents modules de la station ;
 - Ajouter un tableau de bord avec des conditions météorologiques réelles.
