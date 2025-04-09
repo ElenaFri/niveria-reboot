@@ -12,5 +12,5 @@ config_version=5
 
 config/name="QuantumQuest"
 run/main_scene="res://res/interface/Station.tscn"
-config/features=PackedStringArray("4.3", "Forward Plus")
+config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="uid://r8wbw4svoq6"

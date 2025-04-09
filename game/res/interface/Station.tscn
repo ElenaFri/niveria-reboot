@@ -1,7 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://c85sx5an0ejrs"]
+[gd_scene load_steps=5 format=3 uid="uid://c85sx5an0ejrs"]
 
-[ext_resource type="Script" path="res://res/code/NeveriaReboot.gd" id="1_mhpa6"]
+[ext_resource type="Script" uid="uid://dpxefvfheth0c" path="res://res/code/NeveriaReboot.gd" id="1_mhpa6"]
 [ext_resource type="PackedScene" uid="uid://bdsd6s6rls26a" path="res://res/interface/world_environment.tscn" id="1_u3qqc"]
+[ext_resource type="Texture2D" uid="uid://djw5634352bub" path="res://res/interface/img/main_screen.jpg" id="3_0ads2"]
+[ext_resource type="Texture2D" uid="uid://7te0aa8epfc3" path="res://res/interface/img/status_bar.png" id="4_vye64"]
 
 [node name="Station" type="Node3D"]
 script = ExtResource("1_mhpa6")
@@ -9,3 +11,17 @@ script = ExtResource("1_mhpa6")
 [node name="WorldEnvironment" parent="." instance=ExtResource("1_u3qqc")]
 
 [node name="Camera3D" type="Camera3D" parent="."]
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Background" type="Sprite2D" parent="PanelContainer"]
+position = Vector2(574, 324)
+scale = Vector2(0.787364, 0.784255)
+texture = ExtResource("3_0ads2")
+
+[node name="StatusBar" type="Sprite2D" parent="PanelContainer"]
+position = Vector2(575.5, 41.3125)
+scale = Vector2(0.785714, 0.896505)
+texture = ExtResource("4_vye64")

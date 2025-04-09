@@ -9,5 +9,5 @@ func _ready() -> void:
 	app = self
 
 	# Lancement de l'introduction narrative
-	var intro = load("res://res/code/introduction.gd").new()
+	var intro = load("res://res/code/Introduction.gd").new()
 	add_child(intro)
