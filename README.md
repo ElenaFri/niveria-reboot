@@ -13,15 +13,37 @@ Un engin détruit _Niveria_, une **station polaire franco-allemande** où les co
 
 ### Captures d'écran
 
+Écran de jeu principal :
+
+![Main Screen](game/screenshots/main.jpg)
+
+Choix à faire :
+
+![Choice 1](game/screenshots/choice1.jpg)
+![Choice 2](game/screenshots/choice2.jpg)
+
+Fin :
+![Game Over](game/screenshots/gameover.jpg)
+
+
 ### Procédures d'installation et d'exécution
 
 ## Cahier des charges
 
-Pour un exemple de ce qui est attenu, voir https://gitlab.unistra.fr/T234/t4-exemple
-
 ### Objectifs pédagogiques
 
-Identifier 1 à 3 objectifs, avec un titre et une explication d'une phrase.
+Les objectifs pédagogiques consistent à permettre de comprendre au joueur, qui découvre probablement tout ce qui concerne l'Antarctique et les projets scientifiques français ou internationaux qui y sont menés :
+ 
+- **L'architecture de la station n'est pas accessoire, elle permet d'améliorer considérablement les conditions de vie dans un milieu hostile'** nécessitant :
+	- Une adaptation aux conditions physiques et climatiques extrêmes, à l''enfermement, à l'isolement, à un manque d'intimité flagrant (chambre, douche, WC, canapé du salon), aux conflits qui émergent sur des bases personnelles ou communautaires...
+- **L'architecture de la station devrait pallier les problèmes existants, qui impactent déjà le quotidien des résidents** :
+	- Manque d'espace de vie, absence d'insonorisation dans les chambres et les laboratoires, mauvaise isolation thermique des passerelles et contraste de températures, difficultés pour faire une sieste, places insuffisantes à la cantine ; difficultés pour partager l'espace commun...
+- **L'architecture de la station devrait évoluer avec l'évolution des mentalités** :
+	- À l'heure qu'il est, les besoins spécifiques des femmes devraient encore être pris en considération pour quiconque conçoit l'intérieur d'une station polaire (toilettes adaptées, produits hygiéniques, éventuellement espaces d'intimité pour mieux vivre les problèmes dus au cycle hormonal...)
+- **Des mesures concrètes peuvent être prises pour mieux aménager l'espace de vie, remettant l'humain au centre de la conception architecturale'** :
+	- Choix de couleurs et de matériaux ;
+	- Ajustement de la lumière artificielle ;
+	- Meilleure organisation des espaces de loisirs.
 
 #### Objectifs pédagogiques avancés 
 
