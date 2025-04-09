@@ -1,12 +1,24 @@
 class_name Module
 extends Resource
 
-# Type de module (ex: chambre, labo, salle commune...)
-var nom : String
-var confort : int = 0     # influence le score global de confort
-var bruit : int = 0       # gêne potentielle pour les zones voisines
-var vital : bool = false  # est-ce un module vital ? (ex: infirmerie, cuisine)
+# === ATTRIBUTS D'UN MODULE ===
 
+# Nom du module (ex : "Chambre", "Labo de glaciologie", "Salle de repos")
+var nom : String
+
+# Score de confort que ce module apporte à la station (positif ou nul)
+var confort : int = 0
+
+# Niveau de bruit généré (impacte potentiellement les zones voisines)
+var bruit : int = 0
+
+# Est-ce un module vital ? (obligatoire pour le bon fonctionnement de la station)
+var vital : bool = false
+
+
+# === CONSTRUCTEUR DU MODULE ===
+
+# On peut créer un module directement avec ses paramètres
 func _init(nom : String = "", confort : int = 0, bruit : int = 0, vital : bool = false) -> void:
 	self.nom = nom
 	self.confort = confort
