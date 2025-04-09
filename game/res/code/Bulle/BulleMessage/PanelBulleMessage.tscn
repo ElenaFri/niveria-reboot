@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://bte0n114pu03p"]
 
-[ext_resource type="Script" path="res://res/code/Bulle/BulleMessage/BulleMessageScript.gd" id="1_vmfr8"]
+[ext_resource type="Script" uid="uid://cxtpuu2edyhwd" path="res://res/code/Bulle/BulleMessage/BulleMessageScript.gd" id="1_vmfr8"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vblvs"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
