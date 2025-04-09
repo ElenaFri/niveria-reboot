@@ -9,7 +9,7 @@
 
 ## Présentation du projet
 
-Un missile détruit _Niveria_, une **station polaire franco-allemande** implantée à 1000 km de la côte antarctique ; tandis que les gouvernements concernés cherchent une solution à ce scandale géopolitique, vous incarnerez **l'architecte qui reconstruira la station** pour la rendre un minimum confortable pour les chercheurs et les techniciens qui y vivent pendant des mois, dans un milieu naturel extrêmement hostile.
+Un engin détruit _Niveria_, une **station polaire franco-allemande** où les conditions de vie étaient insupportables, implantée à 1000 km de la côte antarctique. Vous incarnerez **l'architecte chargé de reconstruire la station** pour la rendre un minimum confortable pour les chercheurs et les techniciens qui y vivent pendant des mois, dans un milieu naturel extrêmement hostile.
 
 ### Captures d'écran
 
