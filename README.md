@@ -52,6 +52,8 @@ Vous pouvez également télécharger directement le fichier binaire, [pour Linux
 
 Ceci est un _serious game_, ou jeu sérieux, c'est-à-dire, éducatif.
 
+Il a été inspiré par un retour d'expérience d'une station polaire antarctique réelle, _Concordia_ (voir plus d'informations sur le site de l'Institut polaire français ci-dessous).
+
 ### Objectifs pédagogiques
 
 Les objectifs pédagogiques consistent à sensibiliser le joueur, qui découvre probablement tout ce qui concerne l'Antarctique et les projets scientifiques français ou internationaux qui y sont menés, aux idées suivantes :
@@ -110,9 +112,18 @@ Les sous-sections suivantes sont données à titre indicatif et peuvent être ch
 
 #### Actions du joueur
 
-### Scénarios
+### Scénario
 
-Si pertinent, décrire les scénarios possibles. Possibilité de décrire pas à pas un scénario.
+Suite à une destruction de la station _Niveria_ - on se demande si c'était un acte volontaire provenant d'un pays belligérant, au mépris du _Traité sur l'Antarctique_, ou simplement une démolition de bâtiments vétustes - les différents modules la composant doivent être reconstruits. Voilà donc une bonne occasion, pour l'architecte incarné par le joueur, de réaménager l'espace intérieur de ces installations, celles à vocation technique aussi bien que celles de vie.
+
+Pour ce faire, il a à sa disposition un budget fixe restreint et doit diriger les travaux pour maximiser le confort de l'équipe résidant à la base et en prenant des décisions avisées au rythme mensuel. Son score à la fin du jeu dépend essentiellement du confort apporté par la station finale, mais aussi des phénomènes naturels et d'autres aléas.
+
+Au début du jeu, on est en novembre ; il importe de savoir que l'équipe de 80 personnes actuellement présentes à la station sera réduite à seulement 15 pendant l'hiver, soit à partir du mois de mars. Le temps passe vite, et il va falloir se préparer aux conditions les plus hostiles possibles, avec -70°C dehors, la nuit 24h/24, la neige qui ressemble davantage à d'énormes grêlons et l'impossibilité d'être rapatrié à la demande...
+
+Face à ces défis, l'architecte s'efforcera de rendre le chez-soi provisoire des chercheurs et des techniciens confortable, reposant et, de manière générale, adapté à leurs besoins.
+
+_Reboot_ ta Niveria !
+
 
 ### Contraintes de développement
 
@@ -129,4 +140,6 @@ Le code, contenu dans le répertoire [game/res/code/](game/res/code/) (modèles 
 - En l'état, le jeu reflète une vue d'ensemble. Dans une version ultérieure, on pourrait choisir de faire un zoom sur un objectif spécifique de l'architecture polaire, en approfondissant et en proposant des vues détaillée de certaines zone de la carte, voire d'une vue en coupe qui permettrait de réellement visualiser l'intérieur d'un ou de plusieurs modules ;
 - Au lieu de proposer des réponses à choisir dans la liste, mettre à la disposition du joueur une "boîte à outils" qu'il pourra manipuler ;
 - Modéliser la relation humaine dans le jeu : le fait de ne pas avoir le même rapport avec les membres de l'équipe peut le faire avancer ou le freiner, le décourager ou le stimuler ;
+- Exploiter, dans le scénario du jeu, que la station soit utilisée conjointement par deux nations, la France et l'Allemagne ;
+- Faire alterner les saisons, l'été et l'hiver polaires, avec des adaptations saisonnières de l'aménagement ;
 - Ajouter un tableau de bord avec des conditions météorologiques réelles.
