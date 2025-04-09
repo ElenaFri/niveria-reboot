@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bdsd6s6rls26a"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1hwps"]
+sky_top_color = Color(0.719709, 0.848666, 1, 1)
+sky_horizon_color = Color(0.929927, 0.962166, 1, 1)
+sky_energy_multiplier = 8.0
+ground_bottom_color = Color(1, 1, 1, 1)
+ground_horizon_color = Color(0.929927, 0.962166, 1, 1)
+
+[sub_resource type="Sky" id="Sky_tjqfn"]
+sky_material = SubResource("ProceduralSkyMaterial_1hwps")
+
+[sub_resource type="Environment" id="Environment_6245k"]
+background_mode = 2
+sky = SubResource("Sky_tjqfn")
+sky_custom_fov = 48.2
+tonemap_mode = 2
+ssao_enabled = true
+glow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment"]
+environment = SubResource("Environment_6245k")

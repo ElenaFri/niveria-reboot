@@ -1,0 +1,46 @@
+[gd_scene load_steps=4 format=3 uid="uid://bte0n114pu03p"]
+
+[ext_resource type="Script" path="res://res/code/Bulle/BulleMessage/BulleMessageScript.gd" id="1_vmfr8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vblvs"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2r81c"]
+bg_color = Color(0.294118, 0.317647, 0.301961, 0.780392)
+border_color = Color(0.8, 0.8, 0.8, 0)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+
+[node name="BulleMessage" type="Node2D"]
+z_index = 15
+position = Vector2(291, 438)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_vmfr8")
+
+[node name="Panel" type="Panel" parent="."]
+z_index = -1
+offset_left = -760.0
+offset_top = -1020.0
+offset_right = 2034.0
+offset_bottom = 818.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_vblvs")
+
+[node name="Message" type="Label" parent="."]
+z_index = 3
+offset_left = -184.0
+offset_top = 248.0
+offset_right = 1324.0
+offset_bottom = 359.0
+theme_override_colors/font_color = Color(0.486275, 0.741176, 0.980392, 1)
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_2r81c")
+text = "Question"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
