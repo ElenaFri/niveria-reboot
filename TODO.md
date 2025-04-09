@@ -6,12 +6,6 @@
 
 ## Divers
 
-### Brainstorming
-
-- Nom du jeu ?
-- Nom de la station ?
-
-
 ### Notes (prises par Elena)
 
 - Architecture - sensibilité architecturale - dans un milieu particulièrement isolé
@@ -21,7 +15,7 @@
 - Antarctique, un continent aux conditions uniques :
 	- à la différence de l'Arctique, c'est de la terre
 	- t° entre -57° et -93°
-	- 96% de glace (90% de glace terrestre)
+	- 96% de glace (90% de glace terrestre
 	- 1,6 km d'épaisseur de glace en moyenne
 	- deux saisons seulement (5 mois d'été)
 	- pourquoi des stations ? pour faire de la recherche ; au début, c'était surtout géopolitique (quand on construit, on revendique le territoire)
