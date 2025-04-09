@@ -29,6 +29,12 @@ Pareil, mais qui nécessite plus de developpement.
 
 #### Références
 
+- [Encyclopédie polaire](https://www.polarpod.fr/fr/encyclopedie/antarctique/3-milieu/2-le-climat-antarctique)
+- [FOSCARI, Giulia (2021), Antarctic Resolution](https://www.lars-mueller-publishers.com/antarctic-resolution?srsltid=AfmBOoohu21izuq56Y0qhLvg80N8TB85wES-_zovjIF_hFqlzF0zfYiM)
+- [Institut polaire français Paul-Émile Victor](https://institut-polaire.fr/fr/)
+- [Le traité sur l'Antarctique](https://www.ats.aq/f/antarctictreaty.html)
+- [SARGENTI, Justin (2023), Interview sur Concordia, Impact#6](https://www.fpa2.org/en/news/impact-6-08349)
+
 ### Description des fonctionnalités
 
 Les sous-sections suivantes sont données à titre indicatif et peuvent être changées.
