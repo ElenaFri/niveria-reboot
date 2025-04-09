@@ -6,6 +6,12 @@
 
 ## Divers
 
+### Brainstorming
+
+- Nom du jeu ?
+- Nom de la station ?
+
+
 ### Notes (prises par Elena)
 
 - Architecture - sensibilité architecturale - dans un milieu particulièrement isolé
