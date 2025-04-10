@@ -86,13 +86,16 @@ text = "Question"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="PanelReponse" type="Panel" parent="."]
 use_parent_material = true
 offset_left = 176.0
 offset_top = 130.0
-offset_right = 1122.0
-offset_bottom = 542.0
+offset_right = 649.0
+offset_bottom = 482.0
+scale = Vector2(2, 2)
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_2djdp")
+metadata/_edit_use_anchors_ = true
