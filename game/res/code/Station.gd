@@ -40,8 +40,6 @@ func ajouter_module(module : Module) -> void:
 		emit_signal("station_mise_a_jour")
 
 
-
-
 # Définir l’emplacement d’une zone sur la carte (ex: labo -> (2, 3))
 func definir_agencement(zone : String, position : Vector2) -> void:
 	agencement[zone] = position

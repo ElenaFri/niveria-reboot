@@ -42,5 +42,5 @@ func create_question_button(id : int) -> void:
 
 func _on_answer_pressed(id : int) -> void:
 	var c : Callable = Callable(_node, _fonctionReponse)
-	c.call(id)
+	c.call(_reponse[id])
 	queue_free()
