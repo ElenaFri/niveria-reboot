@@ -4,6 +4,7 @@ extends Node
 static var app : NeveriaReboot
 
 var station : Station
+var audioplayer : AudioStreamPlayer
 
 func _ready() -> void:
 	app = self
@@ -13,6 +14,10 @@ func _ready() -> void:
 	add_child(station)
 
 	station.reset_station() # Nettoie au cas où
+	
+	audioplayer = get_node("AudioStreamPlayer")
+	add_child(audioplayer)
+	audioplayer.play()
 
 	# Étape 2 : (optionnel) définir une structure par défaut
 	station.set_structure("Architecture modulaire")
