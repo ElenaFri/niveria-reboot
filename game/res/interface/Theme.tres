@@ -1,0 +1,37 @@
+[gd_resource type="GDScript" format=3 uid="uid://ckgx31yshdydb"]
+
+[resource]
+script/source = "func _create_custom_theme() -> Theme:
+	var theme = Theme.new()
+	
+	# ---- Couleurs de base ----
+	var dark_bg = Color(\"#002446\")
+	var accent = Color(\"#ff3131\")
+	var text_color = Color.WHITE
+	
+	# ---- Style des boutons ----
+	var button_style = StyleBoxFlat.new()
+	button_style.bg_color = accent
+	button_style.corner_radius_top_left = 8
+	button_style.corner_radius_top_right = 8
+	button_style.corner_radius_bottom_left = 8
+	button_style.corner_radius_bottom_right = 8
+	button_style.content_margin_left = 20
+	button_style.content_margin_right = 20
+	
+	theme.set_stylebox(\"normal\", \"Button\", button_style)
+	theme.set_color(\"font_color\", \"Button\", text_color)
+	
+	# ---- Style des panels/fenêtres ----
+	var panel_style = StyleBoxFlat.new()
+	panel_style.bg_color = dark_bg
+	panel_style.corner_radius_top_left = 10
+	panel_style.corner_radius_top_right = 10
+	panel_style.corner_radius_bottom_left = 10
+	panel_style.corner_radius_bottom_right = 10
+	
+	theme.set_stylebox(\"panel\", \"Panel\", panel_style)
+	theme.set_stylebox(\"panel\", \"Window\", panel_style)
+	
+	return theme
+"
