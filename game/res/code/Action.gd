@@ -58,10 +58,9 @@ func _reception_reponse(choix : String) -> void:
 
 
 # === ANALYSE DES CHOIX ET AJOUT DU MODULE APPROPRIÉ ===
-
 func analyser_reponses() -> void:
 	var module : Module
-	
+
 	# Logique simple de choix basé sur mots-clés
 	if "Sport" in reponses_joueur or "détente" in reponses_joueur:
 		module = Module.new("Salle de sport", 20, 5, 0, false)
@@ -70,26 +69,25 @@ func analyser_reponses() -> void:
 	elif "intimité" in reponses_joueur or "repos" in reponses_joueur:
 		module = Module.new("Chambre confortable", 25, 1, 0, true)
 	elif "6 lits bien espacés (Coût: 300, Confort: +6)" in reponses_joueur:
-		module = module.new("Lits espacés", 6, 300, 0, false)
+		module = Module.new("Lits espacés", 6, 0, 300, false)
 	elif "Ajouter des cloisons (Coût: 100, Confort: +10)" in reponses_joueur:
-		module = module.new("Cloisons", 10, 100, 0, false)
+		module = Module.new("Cloisons", 10, 0, 100, false)
 	elif "Rideaux thermiques (Coût: 150, Confort: +15)" in reponses_joueur:
-		module = module.new("Rideaux thermiques", 15, 150, 0, false)
+		module = Module.new("Rideaux thermiques", 15, 0, 150, false)
 	elif "Tableau + tapis (Coût: 130, Confort: +8)" in reponses_joueur:
-		module = module.new("Tableau + tapis", 8, 130, 0, false)
+		module = Module.new("Tableau + tapis", 8, 0, 130, false)
 	elif "Bleu pastel (Confort: +2)" in reponses_joueur:
-		module = module.new("Couleur : Bleu pastel", 2, 0, 0, false)
+		module = Module.new("Couleur : Bleu pastel", 2, 0, 0, false)
 	elif "Beige doux (Confort: +4)" in reponses_joueur:
-		module = module.new("Couleur : Beige doux", 4, 0, 0, false)
+		module = Module.new("Couleur : Beige doux", 4, 0, 0, false)
 	elif "Gris froid (Confort: -3)" in reponses_joueur:
-		module = module.new("Couleur : Gris froid", -3, 0, 0, false)
+		module = Module.new("Couleur : Gris froid", -3, 0, 0, false)
 	elif "Jaune vif (Confort: +8)" in reponses_joueur:
-		module = module.new("Couleur : Jaune vif", 8, 0, 0, false)
+		module = Module.new("Couleur : Jaune vif", 8, 0, 0, false)
 	else:
 		module = Module.new("Module générique", 10, 2, 0, false)
 
 	station.ajouter_module(module)
 
-	# Appeler la suite du jeu si définie
 	if callback_final.is_valid():
 		callback_final.call()
