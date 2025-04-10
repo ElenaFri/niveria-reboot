@@ -8,7 +8,13 @@ var audioplayer : AudioStreamPlayer
 
 func _ready() -> void:
 	app = self
-	
+	var intro : Introduction = Introduction.new()
+	intro.start_intro()
+
+
+
+
+func game_start() -> void:
 	# Étape 1 : Créer une nouvelle station vide
 	station = Station.new()
 	add_child(station)

@@ -1,4 +1,5 @@
 extends Node
+class_name Introduction
 
 func _ready() -> void:
 	start_intro()
@@ -17,8 +18,7 @@ func start_intro() -> void:
 
 func lancer_jeu(index_reponse: String) -> void:
 	if index_reponse == "Oui, donnons-leur un vrai chez-soi !":
-		BulleGestion.send_message("Parfait ! Préparez vos plans : la conception commence maintenant...", true)
-		# Charger la scène principale de gameplay
-		get_tree().change_scene_to_file("res://res/scenes/MainGame.tscn")
+		await BulleGestion.send_message("Parfait ! Préparez vos plans : la conception commence maintenant...", true)
+		NeveriaReboot.app.game_start()
 	else:
-		BulleGestion.send_message("Vous avez décliné la mission. Dommage, les chercheurs resteront frigorifiés.", true)
+		await BulleGestion.send_message("Vous avez décliné la mission. Dommage, les chercheurs resteront frigorifiés.", true)
