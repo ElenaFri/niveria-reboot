@@ -3,9 +3,13 @@
 - Nom du groupe : Les Blueprintables
 - Membres du groupe : [Fahri CETINKAYA](https://git.unistra.fr/fcetinkaya), [Yasmine CHETTATI](https://git.unistra.fr/ychettati), [Elena FRISON](https://git.unistra.fr/e.frison), [Martin FRISON](https://git.unistra.fr/martin.frison)
 - Liens vers les évaluations T4 :
-  - lien 1
-  - lien 2
-  - ...
+  - [BAKIRAY Jehat](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Jehat_Bakiray.md)
+  - [DE AZEVEDO Mathis](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Mathis_DeAzevedo.md)
+  - [GIESE Jean](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Jean_Giese.md)
+  - [LÉGER Hugo](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Hugo_L%C3%A9ger.md)
+  - [MUHARREMOGLU Acelya](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Acelya_Muharremoglu.md)
+  - [SCHNEIDER-SYLVESTRE Martin](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Martin_Schneider-Sylvestre.md)
+  - [WAHL Matéo](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Mat%C3%A9o_Wahl.md)
 
 ## Présentation du projet
 

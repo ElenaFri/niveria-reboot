@@ -16,28 +16,34 @@ func _process(delta: float) -> void:
 	pass
 
 
-func init(question : String, reponse : Array[String] ,fonction : String, node : Node) -> void:
+func init(question: String, reponse: Array[String], fonction: String, node: Node) -> void:
 	_fonctionReponse = fonction
 	_node = node
 	_reponse = reponse
 	_question = question
-	var ques = get_node("Question")
-	ques.text = _question
+	
+	get_node("Question").text = question
+	var container = VBoxContainer.new()
+	get_node("PanelReponse").add_child(container)
 	
 	for i in reponse.size():
-		create_question_button(i)
+		var button = Button.new()
+		button.text = reponse[i]
+		button.add_theme_font_size_override("font_size", 30)
+		container.add_child(button)
+		button.pressed.connect(_on_answer_pressed.bind(i))
 
-
-func create_question_button(id : int) -> void:
-	# Créer un bouton
+func create_question_button(id: int, container: VBoxContainer) -> void:
 	var button = Button.new()
 	button.text = _reponse[id]
-	button.size = Vector2(160, 200)
-	button.position = Vector2(100, id * 100 + 50)
-
-	var panel = get_node("PanelReponse")
-	panel.add_child(button)
-	button.pressed.connect(Callable(_on_answer_pressed).bind(id))
+	button.add_theme_font_size_override("font_size", 30)
+	
+	var style = StyleBoxFlat.new()
+	style.bg_color = Color(0.2, 0.2, 0.3)
+	button.add_theme_stylebox_override("normal", style)
+	
+	container.add_child(button)
+	button.pressed.connect(_on_answer_pressed.bind(id))
 
 
 func _on_answer_pressed(id : int) -> void:

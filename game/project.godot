@@ -10,8 +10,8 @@ config_version=5
 
 [application]
 
-config/name="QuantumQuest"
-run/main_scene="res://res/interface/Station.tscn"
+config/name="Niveria Reboot"
+run/main_scene="uid://b8ogbmabrvtkf"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="uid://r8wbw4svoq6"
 

@@ -44,7 +44,7 @@ icon = ExtResource("4_vye64")
 flat = true
 expand_icon = true
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayerStart" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("5_pv4wt")
 
 [node name="AudioStreamPlayerEnd" type="AudioStreamPlayer" parent="."]
