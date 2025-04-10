@@ -25,5 +25,6 @@ var vital : bool = false
 func _init(nom : String = "", confort : int = 0, cout : int = 0, bruit : int = 0, vital : bool = false) -> void:
 	self.nom = nom
 	self.confort = confort
+	self.cout = cout
 	self.bruit = bruit
 	self.vital = vital

@@ -63,3 +63,9 @@ func get_score_confort() -> int:
 	for module in modules:
 		score += module.confort
 	return score
+
+func get_budget_total() -> int:
+	var budget = 0
+	for module in modules:
+		budget += module.cout
+	return budget
