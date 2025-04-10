@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://bte0n114pu03p"]
+[gd_scene load_steps=3 format=3 uid="uid://bte0n114pu03p"]
 
 [sub_resource type="GDScript" id="GDScript_4lncy"]
 script/source = "extends Node2D
@@ -38,9 +38,6 @@ func enter() -> void:
 	queue_free()
 "
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vblvs"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2r81c"]
 bg_color = Color(0.368627, 0.54902, 0.643137, 0.882353)
 border_width_left = 7
@@ -63,20 +60,12 @@ position = Vector2(291, 438)
 scale = Vector2(0.5, 0.5)
 script = SubResource("GDScript_4lncy")
 
-[node name="Panel" type="Panel" parent="."]
-z_index = -1
-offset_left = -760.0
-offset_top = -1020.0
-offset_right = 2034.0
-offset_bottom = 818.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_vblvs")
-
 [node name="Message" type="Label" parent="."]
 z_index = 3
 offset_left = 206.0
 offset_top = 248.0
-offset_right = 2388.0
-offset_bottom = 364.0
+offset_right = 2026.0
+offset_bottom = 392.0
 theme_override_colors/font_color = Color(0, 0.0941176, 0.196078, 1)
 theme_override_colors/font_outline_color = Color(0.313726, 0.313726, 0.313726, 1)
 theme_override_font_sizes/font_size = 50

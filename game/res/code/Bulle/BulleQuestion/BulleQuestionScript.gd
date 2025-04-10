@@ -56,7 +56,7 @@ func create_question_button(id: int, container: VBoxContainer) -> void:
 	button.add_theme_stylebox_override("normal", style)
 	
 	# Police scalable
-	button.add_theme_font_size_override("font_size", 30)
+	button.add_theme_font_size_override("font_size", 40)
 	button.clip_text = false
 	
 	button.set_meta("_scale", 2.0)  # Béquille, force le scaling
