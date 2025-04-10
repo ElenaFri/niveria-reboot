@@ -17,9 +17,11 @@ Un engin détruit _Niveria_, une **station polaire franco-allemande** où les co
 
 ### Captures d'écran
 
-Écran de jeu principal :
+Écran de lancement de jeu :
 
-![Main Screen](game/screenshots/main.jpg)
+![Menu Screen](game/screenshots/menu_screen.jpg)
+
+_(Note the  pun!)_
 
 Choix à faire :
 
