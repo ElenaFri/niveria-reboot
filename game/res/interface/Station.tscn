@@ -1,12 +1,10 @@
-[gd_scene load_steps=7 format=3 uid="uid://c85sx5an0ejrs"]
+[gd_scene load_steps=6 format=3 uid="uid://c85sx5an0ejrs"]
 
 [ext_resource type="Script" uid="uid://dpxefvfheth0c" path="res://res/code/NeveriaReboot.gd" id="1_mhpa6"]
 [ext_resource type="PackedScene" uid="uid://bdsd6s6rls26a" path="res://res/interface/world_environment.tscn" id="1_u3qqc"]
 [ext_resource type="Texture2D" uid="uid://d1gefog4ueid3" path="res://res/interface/img/main_screen.png" id="3_vye64"]
 [ext_resource type="Texture2D" uid="uid://b7a70j1dms66x" path="res://res/interface/img/exit_button.png" id="4_vye64"]
 [ext_resource type="AudioStream" uid="uid://hhwoxy6yn0o7" path="res://res/interface/snd/Priklyucheniya_pingvinyonka_-_Lolo_(SkySound.cc).mp3" id="5_pv4wt"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pv4wt"]
 
 [node name="Station" type="Node3D"]
 script = ExtResource("1_mhpa6")
@@ -30,26 +28,6 @@ texture = ExtResource("3_vye64")
 expand_mode = 3
 stretch_mode = 6
 
-[node name="GamePanel" type="Panel" parent="PanelContainer"]
-layout_mode = 2
-size_flags_horizontal = 8
-theme_override_styles/panel = SubResource("StyleBoxEmpty_pv4wt")
-metadata/_edit_group_ = true
-
-[node name="GridContainer" type="GridContainer" parent="PanelContainer/GamePanel"]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 25.926
-anchor_top = 2.757
-anchor_right = 27.903
-anchor_bottom = 15.092
-offset_left = -1037.04
-offset_top = -110.28
-offset_right = -1116.12
-offset_bottom = -603.68
-grow_horizontal = 0
-grow_vertical = 0
-
 [node name="Button" type="Button" parent="."]
 anchors_preset = -1
 anchor_left = 0.962
@@ -60,6 +38,7 @@ offset_left = -93.2241
 offset_top = -307.736
 offset_right = 39.7759
 offset_bottom = -210.08
+mouse_default_cursor_shape = 2
 icon = ExtResource("4_vye64")
 flat = true
 expand_icon = true
