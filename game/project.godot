@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="Niveria Reboot"
-run/main_scene="uid://b8ogbmabrvtkf"
-config/features=PackedStringArray("4.4", "Forward Plus")
+run/main_scene="res://res/interface/Station.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
 config/icon="uid://r8wbw4svoq6"
 
 [display]
