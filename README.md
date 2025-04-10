@@ -120,13 +120,26 @@ L'interface du jeu se compose des éléments suivants :
 - La **vue bâtiment**, qui affiche des informations au clic sur un bâtiment, telles que description, principales caractéristiques techniques (matériaux, technologies), couleurs utilisées, nombre de personnes qui sont rattachées à telle structure ;
 - le **panel d'action**, affichant des suggestions de :
 	- construction,
-	- réaménagement,
+	- aménagement,
 	- réorganisation, selon le choix de l'auteur ;
 - Les **boutons** permettant de sélectionner la réponse qu'on pense être adaptée et de décrémenter ou incrémenter les valeurs ajustables ;
-- Les **bulles pop-up**, qui fournissent des explications et des informations complémentaires ;
+- Les **bulles pop-up**, qui fournissent des informations complémentaires et des explications. Ces dernière tendent à être très techniques, sans pour autant être hermétiques, notree préoccupation majeure restant la vulgarisation scientifique. ;
 - Une **fenêtre de fin de partie**, qui donne le récapitulatif des actions menées et affiche le score.
 
 #### Actions du joueur
+
+Le joueur peut :
+
+- Cliquer sur un module de la station polaire, pour afficher les informations qui en relèvent, en modifier des paramètres (suivant le nature du module, car certains ne prévoient pas de modifications de valeurs) ;
+- Cliquer sur un bouton : `Construire`, `Aménager`, `Réorganiser` pour créer un nouvel élément de la structure, aménager l'espace existant ou encore repenser l'organisation actueelle, respectivement ;
+- Choisir une action dans la liste, affichée sur le panel en fonction du bouton appuyé ;
+- Valider ses actions du mois et prendre connaissance des résultats intermédiaires :
+	- Le score est recalculé ;
+	- Une brève explication de ce qu'impliquent vos choix est proposé.
+	
+Les explications tendent à être très technique, sans pour autant être hermétiques, notree préoccupation majeure restant la vulgarisation scientifique.
+
+Ce jeu n'étant pas chronométré, le joueur peut prendre le temps de réfléchir aux solutions qui lui sont proposées, afin d'en choisir celle qui le convainc le plus.
 
 ### Scénario
 
