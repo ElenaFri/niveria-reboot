@@ -63,6 +63,8 @@ func lancer_action_dortoir() -> void:
 	var action := Action.new()
 	add_child(action)
 	
+	#action.reponses_joueur.append("Dortoir")
+	
 	var questions : Array[String] = [
 		"Le dortoir est peu confortable. Que voulez-vous améliorer ?",
 		"Quelle couleur choisir pour l'ambiance ?"
@@ -127,20 +129,18 @@ func _on_module_choisi() -> void:
 func _on_zone_choisi() -> void:
 	print("Zone choisie")
 	
-	lancer_action_dortoir()
 
 func _on_dortoir_amenage() -> void:
 	print("Le dortoir a été aménagé selon vos choix.")
 	var cout_total := 0
 	print("Modules actuels :")
-	
+
 	for module in station.modules:
 		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
 		cout_total += module.cout
 
 	print("Score de confort :", station.get_score_confort())
 	print("Coût total des modules :", cout_total)
-	lancer_action_cuisine()
 
 
 func _on_cuisine_amenage() -> void:
