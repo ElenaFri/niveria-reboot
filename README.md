@@ -19,7 +19,7 @@ Un engin détruit _Niveria_, une **station polaire franco-allemande** où les co
 
 Écran de lancement de jeu :
 
-![Menu Screen](game/screenshots/menu_screen.jpg)
+![Menu Screen](game/screenshots/menu_screen.png)
 
 _(Note the  pun!)_
 
