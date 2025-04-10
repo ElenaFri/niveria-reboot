@@ -32,7 +32,7 @@ func create_question_button(id : int) -> void:
 	# Créer un bouton
 	var button = Button.new()
 	button.text = _reponse[id]
-	button.size = Vector2(160, 60)
+	button.size = Vector2(160, 200)
 	button.position = Vector2(100, id * 100 + 50)
 
 	var panel = get_node("PanelReponse")
