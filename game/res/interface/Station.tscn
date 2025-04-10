@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://c85sx5an0ejrs"]
+[gd_scene load_steps=7 format=3 uid="uid://c85sx5an0ejrs"]
 
 [ext_resource type="Script" uid="uid://dpxefvfheth0c" path="res://res/code/NeveriaReboot.gd" id="1_mhpa6"]
 [ext_resource type="PackedScene" uid="uid://bdsd6s6rls26a" path="res://res/interface/world_environment.tscn" id="1_u3qqc"]
 [ext_resource type="Texture2D" uid="uid://d1gefog4ueid3" path="res://res/interface/img/main_screen.png" id="3_vye64"]
 [ext_resource type="Texture2D" uid="uid://b7a70j1dms66x" path="res://res/interface/img/exit_button.png" id="4_vye64"]
 [ext_resource type="AudioStream" uid="uid://hhwoxy6yn0o7" path="res://res/interface/snd/Priklyucheniya_pingvinyonka_-_Lolo_(SkySound.cc).mp3" id="5_pv4wt"]
+[ext_resource type="AudioStream" uid="uid://cmaw52j37iaap" path="res://res/interface/snd/steps-on-an-icy-surface-crunching-snow.mp3" id="6_ki11m"]
 
 [node name="Station" type="Node3D"]
 script = ExtResource("1_mhpa6")
@@ -45,5 +46,8 @@ expand_icon = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("5_pv4wt")
+
+[node name="AudioStreamPlayerEnd" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_ki11m")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
