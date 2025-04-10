@@ -5,7 +5,7 @@ func _ready() -> void:
 	start_intro()
 
 func start_intro() -> void:
-	await BulleGestion.send_message("L'ancienne station polaire Concordia vient d'être entièrement détruite par un missile.", true)
+	await BulleGestion.send_message("L'ancienne station polaire Niveria vient d'être entièrement détruite par un missile.", true)
 	await BulleGestion.send_message("Un scandale international a éclaté : conditions de vie inhumaines, conflit franco-italien, défauts structurels...", true)
 	await BulleGestion.send_message("Vous avez été nommé architecte en chef pour concevoir une toute nouvelle station en Antarctique.", true)
 	await BulleGestion.send_message("Votre objectif ? Maximiser le confort des scientifiques, malgré un budget restreint et des conditions extrêmes.", true)

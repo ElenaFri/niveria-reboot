@@ -70,23 +70,24 @@ scale = Vector2(0.5, 0.5)
 script = SubResource("GDScript_v2tck")
 
 [node name="Question" type="Label" parent="."]
-offset_left = 72.0
-offset_top = -6.0
-offset_right = 1022.0
-offset_bottom = 84.0
+offset_left = 174.0
+offset_top = -54.0
+offset_right = 1124.0
+offset_bottom = 36.0
 theme_override_colors/font_color = Color(1.50409e-07, 0.0942199, 0.195639, 1)
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_67oyy")
 text = "Question"
 horizontal_alignment = 1
+vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="PanelReponse" type="Panel" parent="."]
 use_parent_material = true
-offset_left = 73.0
-offset_top = 112.0
-offset_right = 1024.0
-offset_bottom = 524.0
+offset_left = 180.0
+offset_top = 104.0
+offset_right = 1131.0
+offset_bottom = 516.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxEmpty_67oyy")
