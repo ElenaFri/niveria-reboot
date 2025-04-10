@@ -52,7 +52,7 @@ Vous pouvez également télécharger directement le fichier binaire, [pour Linux
 
 Ceci est un _serious game_, ou jeu sérieux, c'est-à-dire, éducatif.
 
-Il a été inspiré par un retour d'expérience d'une station polaire antarctique réelle, _Concordia_ (voir plus d'informations sur le site de l'Institut polaire français ci-dessous).
+Il a été inspiré par un retour d'expérience apporté par un ancien résident d'une station polaire antarctique réelle, _Concordia_ (voir plus d'informations sur le site de l'Institut polaire français ci-dessous).
 
 ### Objectifs pédagogiques
 
@@ -104,9 +104,11 @@ Les objectifs pédagogiques consistent à sensibiliser le joueur, qui découvre 
 
 ### Description des fonctionnalités
 
-Les sous-sections suivantes sont données à titre indicatif et peuvent être changées.
-
 #### Simulation
+
+- Le pas de la simulation est un mois ;
+- Les indicateurs sont calculés pour toute station, mais aussi pour chaque installation en partilier ;
+- ...
 
 #### Interface
 
@@ -167,6 +169,7 @@ Le code, contenu dans le répertoire [game/res/code/](game/res/code/) (modèles 
 - Nous partons de l'idée que la station, bien que présumée détruite au lancement du jeu, possède toujours les mêmes modules, dont on n'a pas le droit de varier la forme. On pourrait imaginer un scénario où le joueur la reconstruit vraiment à zéro, un module après l'autre, sur plusieurs années. Par contre, il faudrait que les choix conceptuels adoptés soient réalistes d'un point de vue du génie polaire, techniquement réalisables en réalité ;
 - En l'état, le jeu reflète une vue d'ensemble. Dans une version ultérieure, on pourrait choisir de faire un zoom sur un objectif spécifique de l'architecture polaire, en approfondissant et en proposant des vues détaillée de certaines zone de la carte, voire d'une vue en coupe qui permettrait de réellement visualiser l'intérieur d'un ou de plusieurs modules ;
 - Au lieu de proposer des réponses à choisir dans la liste, mettre à la disposition du joueur une "boîte à outils" qu'il pourra manipuler ;
+- Il serait possible d'introduire des niveaux de difficulté ;
 - Modéliser la relation humaine dans le jeu : le fait de ne pas avoir le même rapport avec les membres de l'équipe peut le faire avancer ou le freiner, le décourager ou le stimuler ;
 - Exploiter, dans le scénario du jeu, que la station soit utilisée conjointement par deux nations, la France et l'Allemagne ;
 - Faire alterner les saisons, l'été et l'hiver polaires, avec des adaptations saisonnières de l'aménagement ;
