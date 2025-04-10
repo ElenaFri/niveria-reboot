@@ -158,7 +158,7 @@ func _on_cuisine_amenage() -> void:
 
 func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
-		audioplayer = AudioStreamPlayer.new()
+		audioplayer.stop()
 		audioplayer = get_node_or_null("AudioStreamPlayerEnd")
 		add_child(audioplayer)
 		audioplayer.play()
