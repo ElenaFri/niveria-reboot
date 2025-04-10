@@ -6,7 +6,6 @@ static var app : NeveriaReboot
 var station : Station
 var audioplayer : AudioStreamPlayer
 
-
 func _ready() -> void:
 	app = self
 	var intro : Introduction = Introduction.new()
@@ -15,41 +14,15 @@ func _ready() -> void:
 	audioplayer = get_node("AudioStreamPlayerStart")
 	audioplayer.play()
 
-
 func game_start() -> void:
 	station = Station.new()
 	add_child(station)
 	station.reset_station()
 	station.set_structure("Architecture modulaire")
 
-	lancer_action_creation()
+	lancer_action_dortoir()
 
-
-func lancer_action_creation() -> void:
-	var action := Action.new()
-	add_child(action)
-
-	var questions : Array[String] = [
-		"Quel est le besoin principal à couvrir en premier ?",
-		"Quel environnement souhaitez-vous instaurer ?"
-	]
-
-	var reponses : Array = []
-	reponses.append([
-		"Repos (pour améliorer la récupération mentale et physique)",
-		"Activité physique (pour maintenir la forme)",
-		"Travail scientifique (priorité à la recherche)"
-	] as Array[String])
-
-	reponses.append([
-		"Intimité (calme, retrait personnel)",
-		"Cohésion de groupe (partage, lien social)",
-		"Performance (efficacité, rendement)"
-	] as Array[String])
-
-	action.init(station, "Module de base", questions, reponses, Callable(self, "_on_module_choisi"))
-
-
+# === MODULE : DORTOIR ===
 func lancer_action_dortoir() -> void:
 	var action := Action.new()
 	add_child(action)
@@ -76,13 +49,17 @@ func lancer_action_dortoir() -> void:
 
 	action.init(station, "Dortoir", questions, reponses, Callable(self, "_on_dortoir_amenage"))
 
+func _on_dortoir_amenage() -> void:
+	lancer_action_cuisine()
 
+# === MODULE : CUISINE ===
 func lancer_action_cuisine() -> void:
 	var action := Action.new()
 	add_child(action)
 
 	var questions : Array[String] = [
-		"Quel équipement ou aménagement souhaitez-vous ajouter à la cuisine ?",
+		"Quel équipement souhaitez-vous ajouter à la cuisine ?",
+		"Autre amélioration possible ?",
 		"Quelle ambiance lumineuse ou ton général ?"
 	]
 
@@ -90,7 +67,10 @@ func lancer_action_cuisine() -> void:
 	reponses.append([
 		"Installer des plans de travail inox (Coût: 200, Confort: +15)",
 		"Ajouter une hotte + ventilation (Coût: 150, Confort: +12)",
-		"Mettre des tables espacées (Coût: 100, Confort: +10)",
+		"Mettre des tables espacées (Coût: 100, Confort: +10)"
+	] as Array[String])
+
+	reponses.append([
 		"Ajouter des plantes/posters food (Coût: 80, Confort: +6)",
 		"Installer un sol carrelé facile à laver (Coût: 120, Confort: +10)",
 		"Ajouter une lumière chaude au plafond (Coût: 70, Confort: +5)"
@@ -104,45 +84,10 @@ func lancer_action_cuisine() -> void:
 
 	action.init(station, "Cuisine", questions, reponses, Callable(self, "_on_cuisine_amenage"))
 
-
-# === CALLBACKS ===
-
-func _on_module_choisi() -> void:
-	print("Module principal initial sélectionné.")
-	for module in station.modules:
-		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-	print("Score de confort :", station.get_score_confort())
-
-	lancer_action_dortoir()
-
-
-func _on_dortoir_amenage() -> void:
-	print("Dortoir aménagé.")
-	var cout_total := 0
-	for module in station.modules:
-		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.cout
-
-	print("Score de confort :", station.get_score_confort())
-	print("Coût total :", cout_total)
-
-	lancer_action_cuisine()
-
-
 func _on_cuisine_amenage() -> void:
-	print("Cuisine aménagée.")
-	var cout_total := 0
-	for module in station.modules:
-		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.cout
-
-	print("Score de confort :", station.get_score_confort())
-	print("Coût total :", cout_total)
-
-	# Enchaîne avec l’infirmerie
 	lancer_action_infirmerie()
 
-
+# === MODULE : INFIRMERIE ===
 func lancer_action_infirmerie() -> void:
 	var action := Action.new()
 	add_child(action)
@@ -167,21 +112,10 @@ func lancer_action_infirmerie() -> void:
 
 	action.init(station, "Infirmerie", questions, reponses, Callable(self, "_on_infirmerie_amenage"))
 
-
 func _on_infirmerie_amenage() -> void:
-	print("Infirmerie aménagée.")
-	var cout_total := 0
-	for module in station.modules:
-		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.cout
-
-	print("Score de confort :", station.get_score_confort())
-	print("Coût total :", cout_total)
-
-	# Enchaîne avec le laboratoire
 	lancer_action_laboratoire()
 
-
+# === MODULE : LABORATOIRE ===
 func lancer_action_laboratoire() -> void:
 	var action := Action.new()
 	add_child(action)
@@ -206,21 +140,10 @@ func lancer_action_laboratoire() -> void:
 
 	action.init(station, "Laboratoire", questions, reponses, Callable(self, "_on_laboratoire_amenage"))
 
-
 func _on_laboratoire_amenage() -> void:
-	print("Laboratoire aménagé.")
-	var cout_total := 0
-	for module in station.modules:
-		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.cout
-
-	print("Score de confort :", station.get_score_confort())
-	print("Coût total :", cout_total)
-
-	# Enchaîne avec la salle commune
 	lancer_action_salle_commune()
 
-
+# === MODULE : SALLE COMMUNE ===
 func lancer_action_salle_commune() -> void:
 	var action := Action.new()
 	add_child(action)
@@ -245,22 +168,17 @@ func lancer_action_salle_commune() -> void:
 
 	action.init(station, "Salle commune", questions, reponses, Callable(self, "_on_salle_commune_amenage"))
 
-
 func _on_salle_commune_amenage() -> void:
-	print("Salle commune aménagée.")
 	var cout_total := 0
+	print("\n✅ Tous les modules ont été aménagés.")
 	for module in station.modules:
 		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
 		cout_total += module.cout
 
-	print("✅ Aménagement terminé !")
-	print("Score total de confort :", station.get_score_confort())
-	print("Coût total final :", cout_total)
+	print("🏁 Score final de confort :", station.get_score_confort())
+	print("💰 Coût total final :", cout_total)
 
-	# Ici tu peux enchaîner avec un écran de bilan, un classement ou une option de rejouer
-
-
-
+# === QUITTER ===
 func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
 		audioplayer.stop()

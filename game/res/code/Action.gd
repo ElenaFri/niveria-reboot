@@ -9,14 +9,14 @@ var reponses_joueur : Array[String] = []
 
 var station : Station
 var callback_final : Callable
-var _nom_module : String
+var nom_module : String
 
 
 # === INITIALISATION ===
 
 func init(_station: Station, _nom_module: String, _questions: Array, _reponses: Array, _callback_final: Callable) -> void:
 	station = _station
-	_nom_module = _nom_module
+	nom_module = _nom_module
 	questions = _questions
 	reponses = _reponses
 	callback_final = _callback_final
@@ -52,16 +52,16 @@ func _reception_reponse(choix: String) -> void:
 	poser_question(reponses_joueur.size())
 
 
-# === CRÉATION DU MODULE FINAL ===
+# === ANALYSE FINALE ET AJOUT DU MODULE ===
 
 func analyser_reponses() -> void:
-	var nom_base := _nom_module
+	var nom_base := nom_module
 	var confort_total := 0
 	var bruit := 0
 	var cout_total := 0
 	var vital := true
 
-	match _nom_module:
+	match nom_module:
 		"Dortoir":
 			confort_total += 10
 			cout_total += 500
@@ -84,7 +84,7 @@ func analyser_reponses() -> void:
 			bruit += 6
 			vital = false
 		_:
-			print("⚠️ Type de module inconnu :", _nom_module)
+			print("⚠️ Type de module inconnu :", nom_module)
 			vital = false
 
 	for r in reponses_joueur:
@@ -98,18 +98,6 @@ func analyser_reponses() -> void:
 				confort_total += 15; cout_total += 150
 			"Tableau + tapis (Coût: 130, Confort: +8)":
 				confort_total += 8; cout_total += 130
-
-			# Couleurs
-			"Bleu pastel (Confort: +2)":
-				confort_total += 2
-			"Beige doux (Confort: +4)":
-				confort_total += 4
-			"Gris froid (Confort: -3)":
-				confort_total -= 3
-			"Jaune vif (Confort: +8)":
-				confort_total += 8
-			"Jaune doux (Confort: +4)":
-				confort_total += 4
 
 			# Cuisine
 			"Installer des plans de travail inox (Coût: 200, Confort: +15)":
@@ -149,10 +137,23 @@ func analyser_reponses() -> void:
 			"Mur végétalisé (Coût: 100, Confort: +6)":
 				confort_total += 6; cout_total += 100; bruit -= 1
 
+			# Couleurs & ambiance (valable pour plusieurs modules)
+			"Bleu pastel (Confort: +2)":
+				confort_total += 2
+			"Beige doux (Confort: +4)":
+				confort_total += 4
+			"Gris froid (Confort: -3)":
+				confort_total -= 3
+			"Jaune vif (Confort: +8)":
+				confort_total += 8
+			"Jaune doux (Confort: +4)":
+				confort_total += 4
+			"Blanc éclatant (Confort: +1)":
+				confort_total += 1
+
 			_:
 				pass
 
-	# Création et ajout du module
 	var module = Module.new("Module : " + nom_base, confort_total, bruit, cout_total, vital)
 	station.ajouter_module(module)
 
