@@ -10,7 +10,10 @@ func _ready() -> void:
 	app = self
 	var intro : Introduction = Introduction.new()
 	intro.start_intro()
-
+	
+	audioplayer = get_node("AudioStreamPlayerStart")
+	add_child(audioplayer)
+	audioplayer.play()
 
 
 
@@ -20,10 +23,6 @@ func game_start() -> void:
 	add_child(station)
 
 	station.reset_station() # Nettoie au cas où
-	
-	audioplayer = get_node("AudioStreamPlayer")
-	add_child(audioplayer)
-	audioplayer.play()
 
 	# Étape 2 : définir une structure par défaut
 	station.set_structure("Architecture modulaire")
@@ -158,7 +157,7 @@ func _on_cuisine_amenage() -> void:
 
 func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
-		audioplayer = AudioStreamPlayer.new()
+		audioplayer.stop()
 		audioplayer = get_node_or_null("AudioStreamPlayerEnd")
 		add_child(audioplayer)
 		audioplayer.play()
