@@ -12,7 +12,6 @@ func _ready() -> void:
 	intro.start_intro()
 	
 	audioplayer = get_node("AudioStreamPlayerStart")
-	add_child(audioplayer)
 	audioplayer.play()
 
 
@@ -159,7 +158,6 @@ func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
 		audioplayer.stop()
 		audioplayer = get_node_or_null("AudioStreamPlayerEnd")
-		add_child(audioplayer)
 		audioplayer.play()
 	
 		var dialog = ConfirmationDialog.new()
