@@ -143,6 +143,11 @@ func _on_cuisine_amenage() -> void:
 
 func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
+		audioplayer.stop()
+		audioplayer = get_node("AudioStreamPlayerEnd")
+		add_child(audioplayer)
+		audioplayer.play()
+	
 		var dialog = ConfirmationDialog.new()
 		dialog.title = ""
 		dialog.dialog_text = " Voulez-vous vraiment quitter Niveria ? "
