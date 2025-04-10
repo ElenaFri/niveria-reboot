@@ -46,6 +46,7 @@ func analyser_reponses() -> void:
 	var bruit := 0
 	var cout_total := 0
 	var vital := true
+	var retour := "🧠 Analyse de vos choix :\n\n"
 
 	match nom_module:
 		"Dortoir":
@@ -75,76 +76,105 @@ func analyser_reponses() -> void:
 
 	for r in reponses_joueur:
 		match r:
-			# Dortoir
+			# DORTOIR
 			"6 lits bien espacés (Coût: 300)":
 				confort_total += 6; cout_total += 300
+				retour += "- L'espacement des lits limite les nuisances sonores et favorise un sommeil réparateur.\n"
 			"Ajouter des cloisons (Coût: 100)":
 				confort_total += 10; cout_total += 100
+				retour += "- Les cloisons augmentent l’intimité et réduisent le stress lié à la promiscuité.\n"
 			"Rideaux thermiques (Coût: 150)":
 				confort_total += 15; cout_total += 150
+				retour += "- Un choix intelligent pour l'isolation contre le froid glacial antarctique.\n"
 			"Tableau + tapis (Coût: 130)":
 				confort_total += 8; cout_total += 130
+				retour += "- L’ajout de déco rend le lieu plus chaleureux et psychologiquement apaisant.\n"
 
-			# Cuisine
+			# CUISINE
 			"Plans de travail inox (Coût: 200)":
 				confort_total += 15; cout_total += 200; bruit += 1
+				retour += "- L’inox est pratique mais peut être froid visuellement et bruyant à l’usage.\n"
 			"Hotte et ventilation (Coût: 150)":
 				confort_total += 12; cout_total += 150; bruit += 2
+				retour += "- Bon choix technique, mais attention au bruit constant de ventilation.\n"
 			"Tables espacées (Coût: 100)":
 				confort_total += 10; cout_total += 100
+				retour += "- Favorise les repas sans gêne et améliore les échanges sociaux.\n"
 			"Plantes ou posters alimentaires (Coût: 80)":
 				confort_total += 6; cout_total += 80; bruit -= 1
+				retour += "- Ces éléments de nature et de couleur diminuent le stress et améliorent l’ambiance.\n"
 			"Sol carrelé facile à laver (Coût: 120)":
 				confort_total += 10; cout_total += 120
+				retour += "- Le carrelage facilite l'hygiène, essentiel en milieu isolé.\n"
 			"Lumière chaude au plafond (Coût: 70)":
 				confort_total += 5; cout_total += 70
+				retour += "- La lumière chaude est essentielle pour contrer la froideur ambiante.\n"
 
-			# Infirmerie
+			# INFIRMERIE
 			"Stockage organisé (Coût: 150)":
 				confort_total += 6; cout_total += 150
+				retour += "- Le rangement médical optimise les soins d'urgence et la sérénité des patients.\n"
 			"Rideaux d’intimité (Coût: 100)":
 				confort_total += 8; cout_total += 100
+				retour += "- Indispensable pour préserver la dignité des patients.\n"
 			"Lumière tamisée (Coût: 50)":
 				confort_total += 5; cout_total += 50
+				retour += "- La lumière douce réduit l’anxiété des blessés ou malades.\n"
 
-			# Laboratoire
+			# LABORATOIRE
 			"Sol isolant (Coût: 200)":
 				confort_total += 4; cout_total += 200; bruit -= 2
+				retour += "- Bon choix acoustique : moins de réverbération dans l’espace de travail.\n"
 			"Bureaux individuels (Coût: 300)":
 				confort_total += 10; cout_total += 300
+				retour += "- Favorise la concentration et l’ergonomie dans les tâches scientifiques.\n"
 			"Éclairage LED froid (Coût: 80)":
 				confort_total += 2; cout_total += 80
+				retour += "- Peu coûteux mais peut fatiguer les yeux à long terme.\n"
 
-			# Salle commune
+			# SALLE COMMUNE
 			"Canapés confortables (Coût: 250)":
 				confort_total += 12; cout_total += 250
+				retour += "- Excellent pour les moments de repos collectif. Bonne récupération garantie.\n"
 			"Coin jeux et loisirs (Coût: 180)":
 				confort_total += 10; cout_total += 180
+				retour += "- Important pour briser la monotonie et renforcer les liens d’équipe.\n"
 			"Mur végétalisé (Coût: 100)":
 				confort_total += 6; cout_total += 100; bruit -= 1
+				retour += "- La nature apaise l’esprit et rompt avec la stérilité des stations polaires.\n"
 
-			# Ambiances générales (sans coût)
+			# AMBIANCE COULEURS
 			"Bleu pastel":
 				confort_total += 2
+				retour += "- Le bleu apaise mais peut paraître froid dans un environnement déjà glacial.\n"
 			"Beige doux":
 				confort_total += 4
+				retour += "- Teinte neutre et rassurante, idéale pour éviter l’ennui visuel.\n"
 			"Gris froid":
 				confort_total -= 3
+				retour += "- À éviter : le gris froid accentue la solitude et la dépression.\n"
 			"Jaune vif":
 				confort_total += 8
+				retour += "- Bonne énergie : ce jaune stimule l’humeur dans un contexte difficile.\n"
 			"Jaune doux":
 				confort_total += 4
+				retour += "- Lumineux mais calme : un choix équilibré.\n"
 			"Blanc éclatant":
 				confort_total += 1
+				retour += "- Attention à l’effet clinique. Peut rappeler un hôpital stérile.\n"
 
 			_:
-				print("Réponse non reconnue :", r)
+				retour += "- Choix inconnu : «%s».\n" % r
 
+	# Création du module
 	var module = Module.new("Module : " + nom_base, confort_total, bruit, cout_total, vital)
 	station.ajouter_module(module)
 
 	print("✅ Module ajouté :", module.nom)
 	print("   Confort:", module.confort, "| Coût:", module.cout, "| Bruit:", module.bruit)
+
+	# 🧾 Afficher feedback personnalisé
+	await BulleGestion.send_message(retour, true)
 
 	if callback_final.is_valid():
 		callback_final.call()
