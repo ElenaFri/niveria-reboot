@@ -12,12 +12,12 @@ func _ready() -> void:
 	station = Station.new()
 	add_child(station)
 
-	station.reset_station() # Nettoie au cas où
+	station.reset_station()
 
-	# Étape 2 : (optionnel) définir une structure par défaut
+	# Étape 2 : définir une structure par défaut
 	station.set_structure("Architecture modulaire")
 
-	# Étape 3 : lancer une action pour interagir avec le joueur
+	# Étape 3 : lancer les actions
 	lancer_action_creation()
 	lancer_action_dortoir()
 	lancer_action_cuisine()
@@ -32,20 +32,19 @@ func lancer_action_creation() -> void:
 		"Quel type d’ambiance voulez-vous favoriser ?"
 	]
 
-	# Construction explicite des sous-listes typées
 	var reponses : Array = []
 	reponses.append(["Repos", "Activité physique", "Travail scientifique"] as Array[String])
 	reponses.append(["Intimité", "Cohésion de groupe", "Performance"] as Array[String])
 
-	# Lancer l'action avec callback
 	action.init(station, questions, reponses, Callable(self, "_on_module_choisi"))
+
 
 func lancer_action_dortoir() -> void:
 	var action := Action.new()
 	add_child(action)
 	
 	var questions : Array[String] = [
-		"Le dortoir est peu confortable. Que voulez vous améliorer ?",
+		"Le dortoir est peu confortable. Que voulez-vous améliorer ?",
 		"Quelle couleur choisir pour l'ambiance ?"
 	]
 	
@@ -55,22 +54,24 @@ func lancer_action_dortoir() -> void:
 		"Ajouter des cloisons (Coût: 100, Confort: +10)",
 		"Rideaux thermiques (Coût: 150, Confort: +15)",
 		"Tableau + tapis (Coût: 130, Confort: +8)"
-	])
+	] as Array[String])
+
 	reponses.append([
 		"Bleu pastel (Confort: +2)",
 		"Beige doux (Confort: +4)",
 		"Gris froid (Confort: -3)",
 		"Jaune vif (Confort: +8)"
-	])
-	
+	] as Array[String])
+
 	action.init(station, questions, reponses, Callable(self, "_on_dortoir_amenage"))
+
 
 func lancer_action_cuisine() -> void:
 	var action := Action.new()
 	add_child(action)
 	
 	var questions : Array[String] = [
-		"La cuisine est peu agréable. Que voulez vous améliorer ?",
+		"La cuisine est peu agréable. Que voulez-vous améliorer ?",
 		"Quelle couleur choisir pour l'ambiance ?"
 	]
 	
@@ -80,17 +81,19 @@ func lancer_action_cuisine() -> void:
 		"Ajouter une hotte + ventilation (Coût: 150, Confort: +12)",
 		"Mettre des tables espacées (Coût: 100, Confort: +10)",
 		"Ajouter des plantes/posters food (Coût: 80, Confort: +6)",
-		"installer un sol carrelé facile à laver (Coût: 120, Confort: +10)",
+		"Installer un sol carrelé facile à laver (Coût: 120, Confort: +10)",
 		"Ajouter une lumière chaude au plafond (Coût: 70, Confort: +5)"
-	])
+	] as Array[String])
+
 	reponses.append([
-		"Jaune doux (Confort: +4)",
-	])
-	
+		"Jaune doux (Confort: +4)"
+	] as Array[String])
+
 	action.init(station, questions, reponses, Callable(self, "_on_cuisine_amenage"))
 
 
-# Appelé après l'action : affiche le module ajouté
+# === CALLBACKS ===
+
 func _on_module_choisi() -> void:
 	print("Création initiale terminée.")
 	print("Modules installés :")
@@ -100,6 +103,7 @@ func _on_module_choisi() -> void:
 
 	print("Score de confort :", station.get_score_confort())
 
+
 func _on_dortoir_amenage() -> void:
 	print("Le dortoir a été aménagé selon vos choix.")
 	var cout_total := 0
@@ -107,23 +111,25 @@ func _on_dortoir_amenage() -> void:
 	
 	for module in station.modules:
 		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.count
-		
+		cout_total += module.cout
+
 	print("Score de confort :", station.get_score_confort())
 	print("Coût total des modules :", cout_total)
-	
+
+
 func _on_cuisine_amenage() -> void:
-	print("La cuisine a été aménagé selon vos choix.")
+	print("La cuisine a été aménagée selon vos choix.")
 	var cout_total := 0
 	print("Modules actuels :")
 	
 	for module in station.modules:
 		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.count
-		
+		cout_total += module.cout
+
 	print("Score de confort :", station.get_score_confort())
 	print("Coût total des modules :", cout_total)
-	
+
+
 func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
 		var dialog = ConfirmationDialog.new()
