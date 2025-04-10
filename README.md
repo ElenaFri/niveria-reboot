@@ -17,16 +17,19 @@ Un engin détruit _Niveria_, une **station polaire franco-allemande** où les co
 
 ### Captures d'écran
 
-Écran de lancement de jeu :
+Écran de lancement :
 
 ![Menu Screen](game/screenshots/menu_screen.png)
 
-_(Note the  pun!)_
+_**(Note the  pun!)**_
+
+Le début :
+
+![Jeu en cours](game/screenshots/main_screen.png)
 
 Choix à faire :
 
-![Choice 1](game/screenshots/choice1.jpg)
-![Choice 2](game/screenshots/choice2.jpg)
+![Choice 1](game/screenshots/choice.jpg)
 
 Fin :
 ![Game Over](game/screenshots/gameover.jpg)
@@ -58,7 +61,7 @@ Vous pouvez également télécharger directement le fichier binaire, [pour Linux
 
 Ceci est un _serious game_, ou jeu sérieux, c'est-à-dire, éducatif.
 
-Il a été inspiré par un retour d'expérience apporté par un ancien résident d'une station polaire antarctique réelle, _Concordia_ (voir plus d'informations sur le site de l'Institut polaire français ci-dessous).
+Il a été inspiré par un retour d'expérience apporté par un ancien résident d'une station polaire antarctique réelle, _Concordia_ (voir plus d'informations sur le site de l'Institut polaire français ci-dessous, ainsi que les documents fournis dans le répertoire `bibliography`).
 
 ### Objectifs pédagogiques
 
@@ -112,9 +115,13 @@ Les objectifs pédagogiques consistent à sensibiliser le joueur, qui découvre 
 
 #### Simulation
 
-- Le pas de la simulation est un mois ;
-- Les indicateurs sont calculés pour toute station, mais aussi pour chaque installation en partilier ;
-- ...
+- Le pas de la simulation est d'un mois ;
+- La station est composée de plusieurs éléments
+- Concrètement, le jeu consiste à faire des choix en répondant aux suggestions d'aménagment, qu'il s'agisse de l'intérieur des bâtiments, de meubles, d'équipements de loisirs, de choix de design... En revanche, l'architecte n'a pas de prise sur la forme des bâtiments ni le plan de la station.
+- Les **budgets initial et restant** sont calculés et affichés sur la barre de status, en haut de l'écran. Ce budget est, bien entendu, commun à tous les éléments de la station et s'élève à 18 millions d'euros par an ;
+- Deux blocs d'indicateurs sont calculés pour toute station, mais aussi pour chaque installation en partilier :
+	- **confort** des résidents de la station, qui est la visée principale de l'architecte d'une station polaire ;
+	- **état** des bâtiments et des infrastructures
 
 #### Interface
 
