@@ -15,8 +15,8 @@ func start_intro() -> void:
 		self
 	)
 
-func lancer_jeu(index_reponse: int) -> void:
-	if index_reponse == 0:
+func lancer_jeu(index_reponse: String) -> void:
+	if index_reponse == "Oui, donnons-leur un vrai chez-soi !":
 		BulleGestion.send_message("Parfait ! Préparez vos plans : la conception commence maintenant...", true)
 		# Charger la scène principale de gameplay
 		get_tree().change_scene_to_file("res://res/scenes/MainGame.tscn")
