@@ -4,15 +4,26 @@ extends Node
 static var app : NeveriaReboot
 
 var station : Station
+var audioplayer : AudioStreamPlayer
 
 func _ready() -> void:
 	app = self
-	
+	var intro : Introduction = Introduction.new()
+	intro.start_intro()
+
+
+
+
+func game_start() -> void:
 	# Étape 1 : Créer une nouvelle station vide
 	station = Station.new()
 	add_child(station)
 
-	station.reset_station()
+	station.reset_station() # Nettoie au cas où
+	
+	audioplayer = get_node("AudioStreamPlayer")
+	add_child(audioplayer)
+	audioplayer.play()
 
 	# Étape 2 : définir une structure par défaut
 	station.set_structure("Architecture modulaire")
@@ -147,19 +158,37 @@ func _on_cuisine_amenage() -> void:
 
 func _on_button_pressed() -> void:
 	if !has_node("ConfirmExitDialog"):
+		audioplayer.stop()
+		audioplayer = get_node("AudioStreamPlayerEnd")
+		add_child(audioplayer)
+		audioplayer.play()
+	
 		var dialog = ConfirmationDialog.new()
 		dialog.title = ""
-		dialog.dialog_text = "Voulez-vous vraiment quitter Niveria ?"
+		dialog.dialog_text = " Voulez-vous vraiment quitter Niveria ? "
 		dialog.connect("confirmed", Callable(get_tree(), "quit"))
 		dialog.get_label().horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		
 		var style = StyleBoxFlat.new()
-		style.bg_color = Color("#5E8CA4") 
+		style.bg_color = Color("#002446") 
 		style.corner_radius_top_left = 10
 		style.corner_radius_top_right = 10
 		style.corner_radius_bottom_left = 10
 		style.corner_radius_bottom_right = 10
 		dialog.add_theme_stylebox_override("panel", style)
+		
+		var button_style = StyleBoxFlat.new()
+		button_style.bg_color = Color("#ff3131")
+		button_style.content_margin_left = 20
+		button_style.content_margin_right = 20
+		
+		dialog.get_ok_button().add_theme_stylebox_override("normal", button_style)
+		dialog.get_cancel_button().add_theme_stylebox_override("normal", button_style)
+		dialog.get_ok_button().add_theme_color_override("font_color", Color.WHITE)
+		dialog.get_cancel_button().add_theme_color_override("font_color", Color.WHITE)
+		
+		dialog.get_ok_button().mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+		dialog.get_cancel_button().mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 		
 		add_child(dialog)
 		dialog.name = "ConfirmExitDialog"
