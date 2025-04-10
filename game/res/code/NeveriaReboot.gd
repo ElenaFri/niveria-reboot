@@ -19,9 +19,6 @@ func _ready() -> void:
 
 	# Étape 3 : lancer les actions
 	lancer_action_creation()
-	lancer_action_dortoir()
-	lancer_action_cuisine()
-	
 
 func lancer_action_creation() -> void:
 	var action := Action.new()
@@ -38,6 +35,18 @@ func lancer_action_creation() -> void:
 
 	action.init(station, questions, reponses, Callable(self, "_on_module_choisi"))
 
+func lancer_action_choose() -> void:
+	var action := Action.new()
+	add_child(action)
+	
+	var questions : Array[String] = [
+		"Quel zone souhaitez-vous améliorer ?"
+	]
+	
+	var reponses : Array = []
+	reponses.append(["Dortoir", "Cuisine"] as Array[String])
+	
+	action.init(station, questions, reponses, Callable(self, "_on_zone_choisi"))
 
 func lancer_action_dortoir() -> void:
 	var action := Action.new()
@@ -96,13 +105,18 @@ func lancer_action_cuisine() -> void:
 
 func _on_module_choisi() -> void:
 	print("Création initiale terminée.")
-	print("Modules installés :")
+	print("Choix principales/secondaires installés :")
 
 	for module in station.modules:
-		print("- ", module.nom)
+		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
 
 	print("Score de confort :", station.get_score_confort())
+	lancer_action_choose()
 
+func _on_zone_choisi() -> void:
+	print("Zone choisie")
+	
+	lancer_action_dortoir()
 
 func _on_dortoir_amenage() -> void:
 	print("Le dortoir a été aménagé selon vos choix.")
@@ -115,6 +129,7 @@ func _on_dortoir_amenage() -> void:
 
 	print("Score de confort :", station.get_score_confort())
 	print("Coût total des modules :", cout_total)
+	lancer_action_cuisine()
 
 
 func _on_cuisine_amenage() -> void:
