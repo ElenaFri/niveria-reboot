@@ -71,14 +71,15 @@ script = SubResource("GDScript_v2tck")
 
 [node name="Question" type="Label" parent="."]
 offset_left = 72.0
-offset_top = -6.0
+offset_top = -54.0
 offset_right = 1022.0
-offset_bottom = 84.0
+offset_bottom = 36.0
 theme_override_colors/font_color = Color(1.50409e-07, 0.0942199, 0.195639, 1)
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_67oyy")
 text = "Question"
 horizontal_alignment = 1
+vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="PanelReponse" type="Panel" parent="."]

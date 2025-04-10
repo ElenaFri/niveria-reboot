@@ -193,4 +193,4 @@ func _on_button_pressed() -> void:
 		add_child(dialog)
 		dialog.name = "ConfirmExitDialog"
 	
-	get_node("ConfirmExitDialog").popup_centered()
+		get_node("ConfirmExitDialog").popup_centered()
