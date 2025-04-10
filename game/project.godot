@@ -11,14 +11,14 @@ config_version=5
 [application]
 
 config/name="Niveria Reboot"
-run/main_scene="res://res/interface/Station.tscn"
+run/main_scene="uid://c55bd05mrajtc"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="uid://r8wbw4svoq6"
 
 [display]
 
-window/size/mode=4
 window/size/resizable=false
+window/size/borderless=true
 window/stretch/aspect="expand"
 
 [rendering]
