@@ -5,9 +5,12 @@ static var app : NeveriaReboot
 
 var station : Station
 var audioplayer : AudioStreamPlayer
+var _budget : Budget
 
 func _ready() -> void:
 	app = self
+	_budget = Budget.new()
+	_budget.definir_budget_initial(5000)
 	var intro := Introduction.new()
 	intro.start_intro()
 
