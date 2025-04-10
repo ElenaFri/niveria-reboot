@@ -1,12 +1,4 @@
-## TODO List  
-
-- [ ]  
-- [ ]   
-- [ ]  
-
-## Divers
-
-### Notes (prises par Elena)
+## Rencontre avec Justin Sargenti (avril 2025)
 
 - Architecture - sensibilité architecturale - dans un milieu particulièrement isolé
 - **Le rôle de l'architecte dans la conception des stations polaires antarctiques françaises**
