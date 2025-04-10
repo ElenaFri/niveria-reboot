@@ -61,7 +61,12 @@ corner_radius_top_right = 30
 corner_radius_bottom_right = 30
 corner_radius_bottom_left = 30
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_67oyy"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2djdp"]
+bg_color = Color(0.368627, 0.54902, 0.643137, 0.788235)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
 
 [node name="BulleQuestion" type="Node2D"]
 z_index = 15
@@ -84,10 +89,10 @@ autowrap_mode = 3
 
 [node name="PanelReponse" type="Panel" parent="."]
 use_parent_material = true
-offset_left = 180.0
-offset_top = 104.0
-offset_right = 1131.0
-offset_bottom = 516.0
+offset_left = 176.0
+offset_top = 130.0
+offset_right = 1122.0
+offset_bottom = 542.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxEmpty_67oyy")
+theme_override_styles/panel = SubResource("StyleBoxFlat_2djdp")

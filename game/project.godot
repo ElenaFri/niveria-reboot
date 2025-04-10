@@ -10,13 +10,14 @@ config_version=5
 
 [application]
 
-config/name="QuantumQuest"
+config/name="Niveria Reboot"
 run/main_scene="uid://b8ogbmabrvtkf"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="uid://r8wbw4svoq6"
 
 [display]
 
+window/size/mode=3
 window/size/borderless=true
 
 [gui]
