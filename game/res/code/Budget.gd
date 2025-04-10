@@ -1,7 +1,7 @@
 class_name Budget
 extends Node
 
-var budget_total : int = 10000
+var budget_total : int = 0
 var budget_restant : int = budget_total
 
 signal budget_mis_a_jour(nouveau_budget : int)
@@ -19,11 +19,8 @@ func payer(montant : int) -> bool:
 		return true
 	else:
 		print("Fonds insuffisants : ", budget_restant, " / requis : ", montant)
+		BulleGestion.send_message("Fonds insuffisants, vous avez échoué à votre mission", false)
 		return false
-
-func rembourser(montant : int) -> void:
-	budget_restant += montant
-	emit_signal("budget_mis_a_jour", budget_restant)
 
 func reset_budget() -> void:
 	budget_restant = budget_total
