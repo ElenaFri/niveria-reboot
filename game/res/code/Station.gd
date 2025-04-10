@@ -69,3 +69,11 @@ func get_budget_total() -> int:
 	for module in modules:
 		budget += module.cout
 	return budget
+
+
+# Calculer le niveau total de bruit de la station
+func get_bruit_total() -> int:
+	var bruit = 0
+	for module in modules:
+		bruit += module.bruit
+	return bruit

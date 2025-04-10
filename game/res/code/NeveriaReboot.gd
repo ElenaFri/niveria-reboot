@@ -8,7 +8,7 @@ var audioplayer : AudioStreamPlayer
 
 func _ready() -> void:
 	app = self
-	var intro : Introduction = Introduction.new()
+	var intro := Introduction.new()
 	intro.start_intro()
 
 	audioplayer = get_node("AudioStreamPlayerStart")
@@ -32,20 +32,19 @@ func lancer_action_dortoir() -> void:
 		"Quel choix de décoration ou ambiance visuelle ?"
 	]
 
-	var reponses : Array = []
+	var reponses = []
 	reponses.append([
-		"6 lits bien espacés (Coût: 300, Confort: +6)",
-		"Ajouter des cloisons (Coût: 100, Confort: +10)",
-		"Rideaux thermiques (Coût: 150, Confort: +15)",
-		"Tableau + tapis (Coût: 130, Confort: +8)"
-	] as Array[String])
-
+		"6 lits bien espacés (Coût: 300)",
+		"Ajouter des cloisons (Coût: 100)",
+		"Rideaux thermiques (Coût: 150)",
+		"Tableau + tapis (Coût: 130)"
+	])
 	reponses.append([
-		"Bleu pastel (Confort: +2)",
-		"Beige doux (Confort: +4)",
-		"Gris froid (Confort: -3)",
-		"Jaune vif (Confort: +8)"
-	] as Array[String])
+		"Bleu pastel",
+		"Beige doux",
+		"Gris froid",
+		"Jaune vif"
+	])
 
 	action.init(station, "Dortoir", questions, reponses, Callable(self, "_on_dortoir_amenage"))
 
@@ -57,30 +56,28 @@ func lancer_action_cuisine() -> void:
 	var action := Action.new()
 	add_child(action)
 
-	var questions : Array[String] = [
+	var questions  : Array[String] = [
 		"Quel équipement souhaitez-vous ajouter à la cuisine ?",
 		"Autre amélioration possible ?",
 		"Quelle ambiance lumineuse ou ton général ?"
 	]
 
-	var reponses : Array = []
+	var reponses = []
 	reponses.append([
-		"Installer des plans de travail inox (Coût: 200, Confort: +15)",
-		"Ajouter une hotte + ventilation (Coût: 150, Confort: +12)",
-		"Mettre des tables espacées (Coût: 100, Confort: +10)"
-	] as Array[String])
-
+		"Plans de travail inox (Coût: 200)",
+		"Hotte et ventilation (Coût: 150)",
+		"Tables espacées (Coût: 100)"
+	]as Array[String])
 	reponses.append([
-		"Ajouter des plantes/posters food (Coût: 80, Confort: +6)",
-		"Installer un sol carrelé facile à laver (Coût: 120, Confort: +10)",
-		"Ajouter une lumière chaude au plafond (Coût: 70, Confort: +5)"
-	] as Array[String])
-
+		"Plantes ou posters alimentaires (Coût: 80)",
+		"Sol carrelé facile à laver (Coût: 120)",
+		"Lumière chaude au plafond (Coût: 70)"
+	]as Array[String])
 	reponses.append([
-		"Jaune doux (Confort: +4)",
-		"Gris froid (Confort: -3)",
-		"Blanc éclatant (Confort: +1)"
-	] as Array[String])
+		"Jaune doux",
+		"Gris froid",
+		"Blanc éclatant"
+	]as Array[String])
 
 	action.init(station, "Cuisine", questions, reponses, Callable(self, "_on_cuisine_amenage"))
 
@@ -92,23 +89,22 @@ func lancer_action_infirmerie() -> void:
 	var action := Action.new()
 	add_child(action)
 
-	var questions : Array[String] = [
-		"Quel type d'aménagement souhaitez-vous pour le confort des soins ?",
-		"Quelle ambiance souhaitez-vous dans l'infirmerie ?"
+	var questions  : Array[String] = [
+		"Quel type d'aménagement souhaitez-vous pour l'infirmerie ?",
+		"Quelle ambiance souhaitez-vous y instaurer ?"
 	]
 
-	var reponses : Array = []
+	var reponses = []
 	reponses.append([
-		"Stockage médical organisé (Coût: 150, Confort: +6)",
-		"Ajout de rideaux d’intimité (Coût: 100, Confort: +8)",
-		"Lumière tamisée (Coût: 50, Confort: +5)"
-	] as Array[String])
-
+		"Stockage organisé (Coût: 150)",
+		"Rideaux d’intimité (Coût: 100)",
+		"Lumière tamisée (Coût: 50)"
+	]as Array[String])
 	reponses.append([
-		"Beige doux (Confort: +4)",
-		"Bleu pastel (Confort: +2)",
-		"Gris froid (Confort: -3)"
-	] as Array[String])
+		"Beige doux",
+		"Bleu pastel",
+		"Gris froid"
+	]as Array[String])
 
 	action.init(station, "Infirmerie", questions, reponses, Callable(self, "_on_infirmerie_amenage"))
 
@@ -121,22 +117,21 @@ func lancer_action_laboratoire() -> void:
 	add_child(action)
 
 	var questions : Array[String] = [
-		"Quels aménagements pour améliorer l’environnement de recherche ?",
+		"Quel aménagement pour améliorer l’environnement de recherche ?",
 		"Quel éclairage ou matériaux privilégier ?"
 	]
 
-	var reponses : Array = []
+	var reponses = []
 	reponses.append([
-		"Matériaux isolants au sol (Coût: 200, Confort: +4)",
-		"Bureaux individuels (Coût: 300, Confort: +10)",
-		"Éclairage LED froid (Coût: 80, Confort: +2)"
-	] as Array[String])
-
+		"Sol isolant (Coût: 200)",
+		"Bureaux individuels (Coût: 300)",
+		"Éclairage LED froid (Coût: 80)"
+	]as Array[String])
 	reponses.append([
-		"Blanc éclatant (Confort: +1)",
-		"Gris froid (Confort: -3)",
-		"Jaune doux (Confort: +4)"
-	] as Array[String])
+		"Blanc éclatant",
+		"Gris froid",
+		"Jaune doux"
+	]as Array[String])
 
 	action.init(station, "Laboratoire", questions, reponses, Callable(self, "_on_laboratoire_amenage"))
 
@@ -153,18 +148,17 @@ func lancer_action_salle_commune() -> void:
 		"Quel style ou ambiance pour cette pièce de vie ?"
 	]
 
-	var reponses : Array = []
+	var reponses = []
 	reponses.append([
-		"Canapés confortables (Coût: 250, Confort: +12)",
-		"Coin jeux et loisirs (Coût: 180, Confort: +10)",
-		"Mur végétalisé (Coût: 100, Confort: +6)"
-	] as Array[String])
-
+		"Canapés confortables (Coût: 250)",
+		"Coin jeux et loisirs (Coût: 180)",
+		"Mur végétalisé (Coût: 100)"
+	]as Array[String])
 	reponses.append([
-		"Jaune vif (Confort: +8)",
-		"Beige doux (Confort: +4)",
-		"Gris froid (Confort: -3)"
-	] as Array[String])
+		"Jaune vif",
+		"Beige doux",
+		"Gris froid"
+	]as Array[String])
 
 	action.init(station, "Salle commune", questions, reponses, Callable(self, "_on_salle_commune_amenage"))
 
