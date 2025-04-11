@@ -167,13 +167,61 @@ func lancer_action_salle_commune() -> void:
 
 func _on_salle_commune_amenage() -> void:
 	var cout_total := 0
+	var confort := station.get_score_confort()
+	var bruit := station.get_bruit_total()
+	for module in station.modules:
+		cout_total += module.cout
+
 	print("\n✅ Tous les modules ont été aménagés.")
 	for module in station.modules:
 		print("- ", module.nom, " (Confort : ", module.confort, ", Coût : ", module.cout, ")")
-		cout_total += module.cout
 
-	print("🏁 Score final de confort :", station.get_score_confort())
+	print("🏁 Score final de confort :", confort)
 	print("💰 Coût total final :", cout_total)
+	print("🔊 Bruit total :", bruit)
+
+	# Affiche un message final personnalisé
+	afficher_bilan_final(confort, cout_total, bruit)
+
+func afficher_bilan_final(confort: int, cout_total: int, bruit: int) -> void:
+	var message1 := "📊 Bilan final de votre station scientifique :\n\n"
+	message1 += "Confort total : %d\n" % confort
+	message1 += "Coût total : %d crédits\n" % cout_total
+	message1 += "Niveau sonore global : %d\n" % bruit
+
+	await BulleGestion.send_message(message1, true)
+
+	var message2 := ""
+
+	# Analyse du confort
+	if confort >= 80:
+		message2 += "✨ Vos choix architecturaux offrent un cadre de vie exceptionnel. L'équipe scientifique vous remerciera pendant des générations !\n"
+	elif confort >= 60:
+		message2 += "😊 Le confort est globalement bon, quelques améliorations seraient possibles, mais la base est agréable à vivre.\n"
+	elif confort >= 40:
+		message2 += "😐 Le confort est moyen. L'équipe risque de subir la rudesse du climat au quotidien.\n"
+	else:
+		message2 += "❄️ Le confort est insuffisant. L'équipe vivra dans des conditions précaires... Espérons qu'ils survivent à l’hiver antarctique.\n"
+
+	# Analyse du coût
+	if cout_total <= 1000:
+		message2 += "\n💡 Vous avez su construire une base fonctionnelle avec un budget très maîtrisé. Bravo !"
+	elif cout_total <= 1600:
+		message2 += "\n💸 Budget bien géré. Certaines concessions ont été faites mais le résultat est solide."
+	else:
+		message2 += "\n⚠️ Attention : le coût est élevé. Votre station est luxueuse, mais était-ce nécessaire ?"
+
+	# Analyse du bruit
+	if bruit >= 10:
+		message2 += "\n\n🔊 Le niveau sonore est élevé. Cela risque de perturber le sommeil et la concentration."
+	elif bruit <= 0:
+		message2 += "\n\n🔇 La station est bien isolée du bruit. Un cadre propice au repos et à la productivité."
+
+	await BulleGestion.send_message(message2, true)
+
+
+
+
 
 # === QUITTER ===
 func _on_button_pressed() -> void:

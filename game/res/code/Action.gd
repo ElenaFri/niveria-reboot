@@ -167,7 +167,7 @@ func analyser_reponses() -> void:
 				retour += "- Choix inconnu : «%s».\n" % r
 
 	# Création du module
-	var module = Module.new("Module : " + nom_base, confort_total, bruit, cout_total, vital)
+	var module = Module.new("Module : " + nom_base, confort_total, cout_total, bruit, vital)
 	station.ajouter_module(module)
 	if not(NeveriaReboot.app._budget.payer(cout_total)):
 		return
