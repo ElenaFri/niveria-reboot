@@ -8,7 +8,7 @@
   - [GIESE Jean](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Jean_Giese.md)
   - [LÉGER Hugo](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Hugo_L%C3%A9ger.md)
   - [MUHARREMOGLU Acelya](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Acelya_Muharremoglu.md)
-  - [SCHNEIDER-SYLVESTRE Martin](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Martin_Schneider-Sylvestre.md)
+  - [SCHNIDER-SYLVESTRE Martin](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Martin_Schnider-Sylvestre.md)
   - [WAHL Matéo](https://git.unistra.fr/les-blueprintables/niveria-reboot/-/blob/main/evaluations/Evaluation-Mat%C3%A9o_Wahl.md)
 
 ## Présentation du projet
