@@ -137,11 +137,10 @@ L'interface du jeu se compose des éléments suivants :
 - La **vue d'ensemble**, permettant de visualiser la station en entier et d'appréhender les grosses modifications qui s'imposent ;
 - La **barre de statut** en haut de l'écran, qui agrège les indicateurs tels que le budget restant, le confort des personnels et l'état actuel des bâtiments. Au milieu de la barre de statut, un résumé de l'histoire est proposé ; il est mis à jour au fil du temps ;
 - La **vue bâtiment**, qui affiche des informations au clic sur un bâtiment, telles que description, principales caractéristiques techniques (matériaux, technologies), couleurs utilisées, nombre de personnes qui sont rattachées à telle structure ;
-- le **panel d'action**, affichant des suggestions de :
+- le **panel d'action** contenant des boutons qui affichent des suggestions de :
 	- construction,
 	- aménagement,
 	- réorganisation, selon le choix de l'auteur ;
-- Les **boutons** permettant de sélectionner la réponse qu'on pense être adaptée et de décrémenter ou incrémenter les valeurs ajustables ;
 - Les **bulles pop-up**, qui fournissent des informations complémentaires et des explications. Ces dernière tendent à être très techniques, sans pour autant être hermétiques, notree préoccupation majeure restant la vulgarisation scientifique. ;
 - Une **fenêtre de fin de partie**, qui donne le récapitulatif des actions menées et affiche le score.
 
@@ -150,13 +149,13 @@ L'interface du jeu se compose des éléments suivants :
 Le joueur peut :
 
 - Cliquer sur un module de la station polaire, pour afficher les informations qui en relèvent, en modifier des paramètres (suivant le nature du module, car certains ne prévoient pas de modifications de valeurs) ;
-- Cliquer sur un bouton : `Construire`, `Aménager`, `Réorganiser` pour créer un nouvel élément de la structure, aménager l'espace existant ou encore repenser l'organisation actueelle, respectivement ;
-- Choisir une action dans la liste, affichée sur le panel en fonction du bouton appuyé ;
+- Cliquer sur un bouton de suggestion pour créer un nouvel élément de la structure, aménager l'espace existant ou encore repenser l'organisation actueelle, respectivement ;
+- Choisir une action dans la liste, affichée sur le panel pendant le temps que le joueur prendra à réfléchir ;
 - Valider ses actions du mois et prendre connaissance des résultats intermédiaires :
 	- Le score est recalculé ;
 	- Une brève explication de ce qu'impliquent vos choix est proposé.
 	
-Les explications tendent à être très technique, sans pour autant être hermétiques, notree préoccupation majeure restant la vulgarisation scientifique.
+Les explications tendent à être très techniques, sans pour autant être hermétiques, notree préoccupation majeure restant la vulgarisation.
 
 Ce jeu n'étant pas chronométré, le joueur peut prendre le temps de réfléchir aux solutions qui lui sont proposées, afin d'en choisir celle qui le convainc le plus.
 
@@ -174,7 +173,7 @@ _Reboot_ ta Niveria !
 
 ### Contraintes de développement
 
-Ce jeu a été développé avec le moteur [Godot Engine 4](https://godotengine.org/). Certains membres de l'équipe ont travaillé sur une machine Linux, d'autres sur Windows. Nous confirmons que le jeu fonctionne parfaitement sur les deux.
+Ce jeu a été développé avec le moteur [Godot Engine 4](https://godotengine.org/), versions 4.4 et 4.3 selon les membres. Certains  ont travaillé sur une machine Linux, d'autres sur Windows. Nous confirmons que le jeu fonctionne parfaitement sur les deux.
 
 À noter qu'il s'agit de GDScript (langage natif de Godot), pas de Godot C# (plus lourd et plus difficile à partager, mais c'est le prix à payer pour son universalité).
 
