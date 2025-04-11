@@ -23,7 +23,7 @@ signal station_mise_a_jour()
 
 func _ready() -> void:
 	var confort : Label = NeveriaReboot.app.get_node("confort")
-	confort.text = "123"# str(get_score_confort())
+	confort.text = str(get_score_confort())
 	print(get_score_confort())
 
 
