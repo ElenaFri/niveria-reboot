@@ -54,19 +54,19 @@ func analyser_reponses() -> void:
 			cout_total += 500
 			bruit += 2
 		"Cuisine":
-			confort_total += 8
+			confort_total += 5
 			cout_total += 700
 			bruit += 4
 		"Infirmerie":
-			confort_total += 12
+			confort_total += 5
 			cout_total += 900
 			bruit += 1
 		"Laboratoire":
-			confort_total += 6
+			confort_total += 3
 			cout_total += 1200
 			bruit += 5
 		"Salle commune":
-			confort_total += 15
+			confort_total += 10
 			cout_total += 400
 			bruit += 6
 			vital = false
