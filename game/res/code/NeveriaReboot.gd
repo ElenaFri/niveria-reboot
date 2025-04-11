@@ -27,6 +27,7 @@ func game_start() -> void:
 
 # === MODULE : DORTOIR ===
 func lancer_action_dortoir() -> void:
+	await annoncer_module("Dortoir", 500)
 	var action := Action.new()
 	add_child(action)
 
@@ -56,6 +57,8 @@ func _on_dortoir_amenage() -> void:
 
 # === MODULE : CUISINE ===
 func lancer_action_cuisine() -> void:
+	await annoncer_module("Cuisine", 700)
+
 	var action := Action.new()
 	add_child(action)
 
@@ -89,6 +92,8 @@ func _on_cuisine_amenage() -> void:
 
 # === MODULE : INFIRMERIE ===
 func lancer_action_infirmerie() -> void:
+	await annoncer_module("Infirmerie", 900)
+
 	var action := Action.new()
 	add_child(action)
 
@@ -116,6 +121,8 @@ func _on_infirmerie_amenage() -> void:
 
 # === MODULE : LABORATOIRE ===
 func lancer_action_laboratoire() -> void:
+	await annoncer_module("Laboratoire", 1200)
+
 	var action := Action.new()
 	add_child(action)
 
@@ -143,6 +150,8 @@ func _on_laboratoire_amenage() -> void:
 
 # === MODULE : SALLE COMMUNE ===
 func lancer_action_salle_commune() -> void:
+	await annoncer_module("Salle commune", 400)
+
 	var action := Action.new()
 	add_child(action)
 
@@ -204,12 +213,12 @@ func afficher_bilan_final(confort: int, cout_total: int, bruit: int) -> void:
 		message2 += "❄️ Le confort est insuffisant. L'équipe vivra dans des conditions précaires... Espérons qu'ils survivent à l’hiver antarctique.\n"
 
 	# Analyse du coût
-	if cout_total <= 1000:
+	if cout_total <= 4000:
 		message2 += "\n💡 Vous avez su construire une base fonctionnelle avec un budget très maîtrisé. Bravo !"
-	elif cout_total <= 1600:
+	elif cout_total <= 4500:
 		message2 += "\n💸 Budget bien géré. Certaines concessions ont été faites mais le résultat est solide."
 	else:
-		message2 += "\n⚠️ Attention : le coût est élevé. Votre station est luxueuse, mais était-ce nécessaire ?"
+		message2 += "\n Le coût est élevé mais votre station est luxueuse."
 
 	# Analyse du bruit
 	if bruit >= 10:
@@ -261,3 +270,10 @@ func _on_button_pressed() -> void:
 		dialog.name = "ConfirmExitDialog"
 
 	get_node("ConfirmExitDialog").popup_centered()
+
+
+func annoncer_module(nom: String, cout: int) -> void:
+	await BulleGestion.send_message(
+		"🛠️ Prochaine étape : aménagement du module **%s**.\n💰 Coût principal estimé : %d crédits." % [nom, cout],
+		true
+	)
