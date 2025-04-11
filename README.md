@@ -17,27 +17,28 @@ Un engin détruit _Niveria_, une **station polaire franco-allemande** où les co
 
 ### Captures d'écran
 
-Écran de lancement :
+#### Écran de lancement :
+<img src="game/screenshots/menu_screen.png" width="700" alt="Menu Screen">
+<em>(Notez le jeu de mots !)</em>
 
-![Menu Screen](game/screenshots/menu_screen.png)
+#### Le début du jeu :
+<img src="game/screenshots/main_screen.png" width="700" alt="Jeu en cours">
 
-_**(Note the  pun!)**_
+#### Choix et résultat :
 
-Le début :
+<div style="display: flex; gap: 20px;">
+  <img src="game/screenshots/choice1.png" width="550" alt="Choix">
+  <img src="game/screenshots/choice2.png" width="550" alt="Résultat">
+</div>
 
-![Jeu en cours](game/screenshots/main_screen.png)
+#### Écrans de fin :
 
-Choix à faire :
+<div style="display: flex; gap: 20px; margin-top: 10px;">
+  <img src="game/screenshots/gameover.png" width="400" alt="Game Over">
+  <img src="game/screenshots/gameover_exp.png" width="400" alt="Explications">
+</div>
 
-![Choice 1](game/screenshots/choice.png)
-
-Fin :
-
-![Game Over](game/screenshots/gameover.png)
-![Game Over - Explications](game/screenshots/gameover_exp.png)
-
-
-### Procédures d'installation et d'exécution
+#### Procédures d'installation et d'exécution
 
 Plusieurs options sont possibles.
 
@@ -169,6 +170,11 @@ Pour ce faire, il a à sa disposition un budget fixe restreint et doit diriger l
 Au début du jeu, on est en novembre ; il importe de savoir que l'équipe de 80 personnes actuellement présentes à la station sera réduite à seulement 15 pendant l'hiver, soit à partir du mois de mars. Le temps passe vite, et il va falloir se préparer aux conditions les plus hostiles possibles, avec -70°C dehors, la nuit 24h/24, la neige qui ressemble davantage à d'énormes grêlons et l'impossibilité d'être rapatrié à la demande...
 
 Face à ces défis, l'architecte s'efforcera de rendre le chez-soi provisoire des chercheurs et des techniciens confortable, reposant et, de manière générale, adapté à leurs besoins.
+
+Deux fins de jeu sont possibles :
+
+- Cela se solde par un échec si on a épuisé le budget avant l'heure. Malheureusement, faire de la recherche en Antarctique demande des moyens très importants, impossible pour un particulier de financier ce projet !
+- Si on arrive à réagir à tous les problèmes et à faire tous les choix dans les limites du budget, la station continuera de fonctionner dans tous les cas, mais vous pourrez vous flatter d'avoir embelli le quotidien des chercheurs et techniciens qui y résident - ou, au contraire, leur gâcher complètement leurs longs mois d'hivernance...
 
 _Reboot_ ta Niveria !
 
