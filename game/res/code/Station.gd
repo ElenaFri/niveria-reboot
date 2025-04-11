@@ -21,6 +21,12 @@ signal station_mise_a_jour()
 
 # === MÉTHODES DE MODIFICATION DE LA STATION ===
 
+func _ready() -> void:
+	var confort : Label = NeveriaReboot.app.get_node("confort")
+	confort.text = "123"# str(get_score_confort())
+	print(get_score_confort())
+
+
 # Définir la structure générale de la station
 func set_structure(nouvelle_structure : String) -> void:
 	structure = nouvelle_structure
@@ -37,7 +43,10 @@ func set_palette(zone : String, couleur : String) -> void:
 func ajouter_module(module : Module) -> void:
 	if not modules.has(module):
 		modules.append(module)
-		emit_signal("station_mise_a_jour")
+		var confort : Label = NeveriaReboot.app.get_node("confort")
+		confort.text = str(get_score_confort())
+	
+	emit_signal("station_mise_a_jour")
 
 
 # Définir l’emplacement d’une zone sur la carte (ex: labo -> (2, 3))

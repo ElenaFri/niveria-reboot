@@ -49,4 +49,20 @@ stream = ExtResource("5_pv4wt")
 [node name="AudioStreamPlayerEnd" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("6_ki11m")
 
+[node name="confort" type="Label" parent="."]
+z_index = 3
+offset_left = 1361.0
+offset_top = 38.0
+offset_right = 1488.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 26
+
+[node name="budget" type="Label" parent="."]
+z_index = 3
+offset_left = 168.0
+offset_top = 39.0
+offset_right = 295.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 26
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
