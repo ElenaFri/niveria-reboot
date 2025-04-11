@@ -26,13 +26,14 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 # Propositions d'amélioration du cahier des charges
 
-- Proposition 1
-- Proposition 2
+- définir clairement les savoirs visés
+- Préciser le niveau d’étude des étudiants visé, adapter le niveau par rapport à ça
+- Plateforme cible (PC ? Web ? Mobile ?)
 
 # Propositions d'amélioration du jeu
 
-- Proposition 1
-- Proposition 2
+- différiencier en ajoutant des couleurs les actions positifs et négatifs. Elles sont toutes dans la même case actuellement.
+- Peut-être changer le fond de l'iterface à chaque mission, pour mieux comprendre où on en est.
 
 ## Grille d'évaluation T2 (à remplir par les membres du groupe T4)
 
