@@ -26,14 +26,21 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 # Propositions d'amélioration du cahier des charges
 
-- Proposition 1
-- Proposition 2
-- Poposition 3 test
+- Corriger les fautes de frappe et d'orthographe ( "l''enfermement", "en partilier" au lieu en particulier).
+- Détailler toutes les listes et terminer les énumarations incomplètes ( qui se finnissent par "...").
+- Expliquer en détail comment le score final est calculé.
+- Dans Fonctionnalités et scénarios avancés, détailler l'idée de "boîte à outils" pour remplacer les choix dans une liste car l'idée est trop abstraite écrit comme ça.
+- Dans la section Fonctionnalités et scénarios avancés, détailler les niveaux de difficultés. Par exemple écrire si on peut y accéder dès les début ou encore les différences entre les niveaux de difficultés.
+- Corriger le conflit d'information entre le prototype et le cahier des charges. Dans le jeu c'est l'Italie et non l'Allemagne, renseigné dans la présentation du projet et dans fonctionnalités et scénarios avancés, qui est une des nations utilisant la station.
+- Supprimer la répétition entre l'avant dernier point de Fonctionnalités et scénarios avancés avec le premier point, "Déplacement des personnels" et "intégration de personnages qui se déplacent".
+- Dans la section Simulation, détailler le système d'authentification et la gestion du fichier csv.
 
 # Propositions d'amélioration du jeu
 
-- Proposition 1
-- Proposition 2
+- Détaillé l'échelle de mesure pour le niveau d'état. Par exemple est ce que "satisfaisant" signifie que c'est moyen ou bon ?
+- Ajouter un repère temporel claire en dehors du scénario pour mieux se reperer dans le temps et cela permettrait de s'adapté en fonction des saisons également.
+- Développer un aspect sur la santé des personnages lié au confort mais aussi aux potentiels évènements négatifs qui pourrait apparaître dans ce genre d'environnement
+- Diminuer la fréquence des pop-up, le jeu ne laisse aucune pause. Probablement dû a l'absence de l'implémentation des indicateurs pour chaque installations dans le prototype.
 
 ## Grille d'évaluation T2 (à remplir par les membres du groupe T4)
 
