@@ -27,12 +27,50 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 # Propositions d'amélioration du cahier des charges
 
 - Proposition 1
+
+Le projet est très bien expliqué et le texte bien espacé et donc bien lisible, mais il y a tout de même des informations en trop, des informations répétitives. Par exemple, dire que « chaque détail architectural détermine la survie et la productivité dans les conditions extrêmes qui y règnent » est déjà mentionné quelques lignes plus tôt et n’est donc pas nécessaire dans son contexte. 
+
+<=> textes répétitifs inutiles.
+
 - Proposition 2
+
+A l’inverse, certains éléments essentiels ne sont pas assez développé, par exemple : « le jeu consiste à faire des choix en répondant aux suggestions d'aménagement, qu'il s'agisse de l'intérieur des bâtiments, de meubles, d'équipements de loisirs, de choix de design... », les « ... » devraient être plus développés car comportent l’élément principal du jeu.
+
+<=> Manque d’informations.
+
+- Proposition 3
+
+Fautes d’orthographes et fautes de frappes trop répétitives sur certains paragraphe « le nature », « actueelle », « notree », etc. Ce qui donne un effet de travail baclé.
+
+<=> Amélioration de l’orthographe et des fautes de frappes.
+
+- Proposition 4
+
+Mettre en place/améliorer le système d'authentification, pour pouvoir potentiellement mettre un leaderboard (pourquoi pas visible en ligne) afin de se comparer aux autres et de tenter de se surpasser comme dans une compétition.
+
+- Proposition 5
+
+Ajouter une statistique de santé des personnes travaillant dans cette station afin de rendre le jeu plus réaliste et pour qu'on se rende plus compte d'à quel point la santé de ces personnes est primordial et peut être problématique dans ces domaines.
 
 # Propositions d'amélioration du jeu
 
 - Proposition 1
+
+Certains éléments du jeu pourraient être améliorés, notamment le fait que nous n’avons que une statistique du confort et du budget, or certaines informations comme la nuisance sonore ne sont pas affichées, et nous n’obtenons les résultats de cette dernière qu’une fois la partie terminée. Ainsi il pourrait être envisageable de répartir le confort en plusieurs sous-catégories avec une statistique global.
+
+<=> Approfondissement des données nécessaires.
+
 - Proposition 2
+
+Certaines donnés n’ont pas pu être achevée, il est mentionné l’état de bâtiments, or cette donnée n’apparaît pas, il y une donnée nommée « état » qui représente l’état global, mais celle-ci n’est pas terminée et fixe.
+
+<=> Données inachevée (aussi dû au manque de temps donc pas entièrement de leur faute)
+
+- Proposition 3
+
+Les propositions dans le jeu sont répétitives, parmi les choix des couleurs par exemples, on revoit souvent « jaune vif», « beige doux», etc. Il serait donc envisageable de rajouter plus d’option par la suite.
+
+<=> Rajouter des choix pour éviter les répétition.
 
 ## Grille d'évaluation T2 (à remplir par les membres du groupe T4)
 
