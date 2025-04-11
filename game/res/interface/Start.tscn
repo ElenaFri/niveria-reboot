@@ -7,33 +7,33 @@
 script = ExtResource("1_plfiu")
 
 [node name="TextureRect" type="TextureRect" parent="."]
-offset_left = -7.0
-offset_top = -3.0
-offset_right = 655.0
-offset_bottom = 649.0
+offset_left = 615.0
+offset_top = 211.0
+offset_right = 1277.0
+offset_bottom = 863.0
 texture = ExtResource("2_wwrxc")
 expand_mode = 3
 stretch_mode = 5
 
 [node name="button_start" type="Button" parent="."]
-offset_left = 216.0
-offset_top = 452.0
-offset_right = 443.0
-offset_bottom = 495.0
+offset_left = 835.0
+offset_top = 669.0
+offset_right = 1062.0
+offset_bottom = 712.0
 text = "Lancer la Mission"
 
 [node name="button_quit" type="Button" parent="."]
-offset_left = 217.0
-offset_top = 513.0
-offset_right = 445.0
-offset_bottom = 552.0
+offset_left = 833.0
+offset_top = 721.0
+offset_right = 1061.0
+offset_bottom = 760.0
 text = "Quitter"
 
 [node name="RichTextLabel" type="RichTextLabel" parent="."]
-offset_left = 109.0
-offset_top = 576.0
-offset_right = 544.0
-offset_bottom = 616.0
+offset_left = 734.0
+offset_top = 781.0
+offset_right = 1169.0
+offset_bottom = 821.0
 text = "Une Mission pour réinventer le confort en Antarctique"
 
 [connection signal="pressed" from="button_start" to="." method="_on_start_pressed"]
