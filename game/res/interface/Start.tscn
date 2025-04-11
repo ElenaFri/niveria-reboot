@@ -4,37 +4,41 @@
 [ext_resource type="Texture2D" uid="uid://d3bkd8yymgupk" path="res://res/interface/img/menuScreen.png" id="2_wwrxc"]
 
 [node name="Start" type="Node2D"]
+position = Vector2(-2, -10)
 script = ExtResource("1_plfiu")
 
 [node name="TextureRect" type="TextureRect" parent="."]
-offset_left = 244.0
 offset_top = 6.0
-offset_right = 906.0
+offset_right = 662.0
 offset_bottom = 658.0
 texture = ExtResource("2_wwrxc")
 expand_mode = 3
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="button_start" type="Button" parent="."]
-offset_left = 464.0
+offset_left = 220.0
 offset_top = 464.0
-offset_right = 691.0
+offset_right = 447.0
 offset_bottom = 507.0
 text = "Lancer la Mission"
+metadata/_edit_use_anchors_ = true
 
 [node name="button_quit" type="Button" parent="."]
-offset_left = 462.0
+offset_left = 218.0
 offset_top = 516.0
-offset_right = 690.0
+offset_right = 446.0
 offset_bottom = 555.0
 text = "Quitter"
+metadata/_edit_use_anchors_ = true
 
 [node name="RichTextLabel" type="RichTextLabel" parent="."]
-offset_left = 363.0
+offset_left = 119.0
 offset_top = 576.0
-offset_right = 798.0
+offset_right = 554.0
 offset_bottom = 616.0
 text = "Une Mission pour réinventer le confort en Antarctique"
+metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="button_start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="button_quit" to="." method="_on_quit_pressed"]
