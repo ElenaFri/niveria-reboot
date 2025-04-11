@@ -78,10 +78,10 @@ func analyser_reponses() -> void:
 		match r:
 			# DORTOIR
 			"6 lits bien espacés (Coût: 300)":
-				confort_total += 6; cout_total += 300
+				confort_total += 12; cout_total += 300
 				retour += "- L'espacement des lits limite les nuisances sonores et favorise un sommeil réparateur.\n"
 			"Ajouter des cloisons (Coût: 100)":
-				confort_total += 10; cout_total += 100
+				confort_total += 6; cout_total += 100
 				retour += "- Les cloisons augmentent l’intimité et réduisent le stress lié à la promiscuité.\n"
 			"Rideaux thermiques (Coût: 150)":
 				confort_total += 15; cout_total += 150
@@ -92,10 +92,10 @@ func analyser_reponses() -> void:
 
 			# CUISINE
 			"Plans de travail inox (Coût: 200)":
-				confort_total += 15; cout_total += 200; bruit += 1
+				confort_total += 10; cout_total += 200; bruit += 1
 				retour += "- L’inox est pratique mais peut être froid visuellement et bruyant à l’usage.\n"
 			"Hotte et ventilation (Coût: 150)":
-				confort_total += 12; cout_total += 150; bruit += 2
+				confort_total += 12; cout_total += 150; bruit += 3
 				retour += "- Bon choix technique, mais attention au bruit constant de ventilation.\n"
 			"Tables espacées (Coût: 100)":
 				confort_total += 10; cout_total += 100
@@ -104,7 +104,7 @@ func analyser_reponses() -> void:
 				confort_total += 6; cout_total += 80; bruit -= 1
 				retour += "- Ces éléments de nature et de couleur diminuent le stress et améliorent l’ambiance.\n"
 			"Sol carrelé facile à laver (Coût: 120)":
-				confort_total += 10; cout_total += 120
+				confort_total += 8; cout_total += 120
 				retour += "- Le carrelage facilite l'hygiène, essentiel en milieu isolé.\n"
 			"Lumière chaude au plafond (Coût: 70)":
 				confort_total += 5; cout_total += 70
@@ -129,7 +129,7 @@ func analyser_reponses() -> void:
 				confort_total += 10; cout_total += 300
 				retour += "- Favorise la concentration et l’ergonomie dans les tâches scientifiques.\n"
 			"Éclairage LED froid (Coût: 80)":
-				confort_total += 2; cout_total += 80
+				confort_total -= 5; cout_total += 80
 				retour += "- Peu coûteux mais peut fatiguer les yeux à long terme.\n"
 
 			# SALLE COMMUNE
@@ -140,18 +140,18 @@ func analyser_reponses() -> void:
 				confort_total += 10; cout_total += 180
 				retour += "- Important pour briser la monotonie et renforcer les liens d’équipe.\n"
 			"Mur végétalisé (Coût: 100)":
-				confort_total += 6; cout_total += 100; bruit -= 1
-				retour += "- La nature apaise l’esprit et rompt avec la stérilité des stations polaires.\n"
+				confort_total += 4; cout_total += 100; bruit -= 2
+				retour += "- Le mur végétalisé réduit efficacement le bruit tout en apaisant l’atmosphère.\n"
 
 			# AMBIANCE COULEURS
 			"Bleu pastel":
-				confort_total += 2
+				confort_total -= 3
 				retour += "- Le bleu apaise mais peut paraître froid dans un environnement déjà glacial.\n"
 			"Beige doux":
 				confort_total += 4
 				retour += "- Teinte neutre et rassurante, idéale pour éviter l’ennui visuel.\n"
 			"Gris froid":
-				confort_total -= 3
+				confort_total -= 8
 				retour += "- À éviter : le gris froid accentue la solitude et la dépression.\n"
 			"Jaune vif":
 				confort_total += 8
