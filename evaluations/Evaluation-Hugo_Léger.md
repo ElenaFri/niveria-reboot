@@ -28,6 +28,7 @@ Les étapes du projet tuteuré T2 sont les suivantes :
 
 - Proposition 1
 - Proposition 2
+- Poposition 3 test
 
 # Propositions d'amélioration du jeu
 
