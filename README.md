@@ -29,11 +29,12 @@ Le début :
 
 Choix à faire :
 
-![Choice 1](game/screenshots/choice.jpg)
+![Choice 1](game/screenshots/choice.png)
 
 Fin :
 
-![Game Over](game/screenshots/gameover.jpg)
+![Game Over](game/screenshots/gameover.png)
+![Game Over - Explications](game/screenshots/gameover_exp.png)
 
 
 ### Procédures d'installation et d'exécution
