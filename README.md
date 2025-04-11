@@ -18,24 +18,24 @@ Un engin détruit _Niveria_, une **station polaire franco-allemande** où les co
 ### Captures d'écran
 
 #### Écran de lancement :
-<img src="game/screenshots/menu_screen.png" width="600" alt="Menu Screen">
+<img src="game/screenshots/menu_screen.png" width="700" alt="Menu Screen">
 <em>(Notez le jeu de mots !)</em>
 
 #### Le début du jeu :
-<img src="game/screenshots/main_screen.png" width="600" alt="Jeu en cours">
+<img src="game/screenshots/main_screen.png" width="700" alt="Jeu en cours">
 
 #### Choix et résultat :
 
 <div style="display: flex; gap: 20px;">
-  <img src="game/screenshots/choice1.png" width="500" alt="Choix">
-  <img src="game/screenshots/choice2.png" width="500" alt="Résultat">
+  <img src="game/screenshots/choice1.png" width="550" alt="Choix">
+  <img src="game/screenshots/choice2.png" width="550" alt="Résultat">
 </div>
 
 #### Écrans de fin :
 
 <div style="display: flex; gap: 20px; margin-top: 10px;">
-  <img src="game/screenshots/gameover.png" width="500" alt="Game Over">
-  <img src="game/screenshots/gameover_exp.png" width="500" alt="Explications">
+  <img src="game/screenshots/gameover.png" width="400" alt="Game Over">
+  <img src="game/screenshots/gameover_exp.png" width="400" alt="Explications">
 </div>
 
 #### Procédures d'installation et d'exécution
