@@ -171,6 +171,11 @@ Au début du jeu, on est en novembre ; il importe de savoir que l'équipe de 80 
 
 Face à ces défis, l'architecte s'efforcera de rendre le chez-soi provisoire des chercheurs et des techniciens confortable, reposant et, de manière générale, adapté à leurs besoins.
 
+Deux fins de jeu sont possibles :
+
+- Cela se solde par un échec si on a épuisé le budget avant l'heure. Malheureusement, faire de la recherche en Antarctique demande des moyens très importants, impossible pour un particulier de financier ce projet !
+- Si on arrive à réagir à tous les problèmes et à faire tous les choix dans les limites du budget, la station continuera de fonctionner dans tous les cas, mais vous pourrez vous flatter d'avoir embelli le quotidien des chercheurs et techniciens qui y résident - ou, au contraire, leur gâcher complètement leurs longs mois d'hivernance...
+
 _Reboot_ ta Niveria !
 
 ### Contraintes de développement
