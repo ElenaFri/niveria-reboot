@@ -32,6 +32,7 @@ Choix à faire :
 ![Choice 1](game/screenshots/choice.jpg)
 
 Fin :
+
 ![Game Over](game/screenshots/gameover.jpg)
 
 
@@ -115,13 +116,16 @@ Les objectifs pédagogiques consistent à sensibiliser le joueur, qui découvre 
 
 #### Simulation
 
-- Le pas de la simulation est d'un mois ;
+- Le pas de la simulation est d'un mois.
 - La station est composée de plusieurs éléments
 - Concrètement, le jeu consiste à faire des choix en répondant aux suggestions d'aménagment, qu'il s'agisse de l'intérieur des bâtiments, de meubles, d'équipements de loisirs, de choix de design... En revanche, l'architecte n'a pas de prise sur la forme des bâtiments ni le plan de la station.
-- Les **budgets initial et restant** sont calculés et affichés sur la barre de status, en haut de l'écran. Ce budget est, bien entendu, commun à tous les éléments de la station et s'élève à 18 millions d'euros par an ;
+- Les **budgets initial et restant** sont calculés et affichés sur la barre de status, en haut de l'écran. Ce budget est, bien entendu, commun à tous les éléments de la station et s'élève à 18 millions d'euros par an. Il va de soi qu'il sera partagé entre les différentes missions scientifiques réalisées à la station (en sismologie, météorologie, écologie, études spatiales...)
 - Deux blocs d'indicateurs sont calculés pour toute station, mais aussi pour chaque installation en partilier :
-	- **confort** des résidents de la station, qui est la visée principale de l'architecte d'une station polaire ;
-	- **état** des bâtiments et des infrastructures
+	- **confort** des résidents, qui est la visée principale de l'architecte d'une station polaire, sa raison d'être dans ce lieu inhospitalier ;
+	- **état** des bâtiments et des infrastructures. Généralement, il est tout à fait satisfaisant, car un accident pourrait être mortel, mais comme n'importe quels matériels, ceux de la station polaire se dégradent aussi, surtout ceux qui sont exposés au froid extrême dehors. Plus les infrastructures sont en mauvais état, plus il faudra octroyer de moyens à leur réparation rapide, si possible immédiate.
+- Dans cette première déclinaison de notre jeu, **l'architecte** ne manipule pas directment des objets ou des matériaux, mais fait des choix parmi ceux proposés. Certains de ces choix sont utiles et bénéfiques, d'autres n'apportent pas de changements considérables, d'autres encore peuvent avoir des effets délétères. Une fois que le joueur a validé son choix en  cliquant sur la proposition qu'il privilégie, son choix est évalué, avec un explication à la clé, affichée à côté du choix qu'il a fait.
+- Les interventions du joueur sont limitées par le budget, que certains aléas peuvent diminuer encore. Le jeu s'achève donc au moment où le joueur n'a plus d'argent - ou avant en cliquant sur le bouton de sortie, s'il ne souhaite pas rester jusqu'à la fin. Dans les deux cas, un récapitulatif de ses actions est affiché, avec un score basé sur le niveau de confort atteint. 
+- Dans la version avec authentification, les résultats sont sauvegardés dans un fichier CSV. Ainsi pourra-t-il consulter ses résultats précédents pour se perfectionner.
 
 #### Interface
 
