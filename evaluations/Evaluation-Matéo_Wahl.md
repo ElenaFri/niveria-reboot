@@ -101,7 +101,7 @@ Les étapes du projet tuteuré T2 sont les suivantes :
   - [ ] Julien Gossa est owner du dépôt GIT.
   - [ ] Julien Gossa n'est pas owner du dépôt GIT.
 
-Justifications :
+Justifications : Le dépot git fonctionne correctement et est bien présenté. Les fichiers sont compréhensibles et bien noté. Les commits sont égalements bien faits et logiques.
 
 ## Prototype
 - Installation
@@ -127,7 +127,7 @@ Justifications :
 
 Résumer en une phrase ce que vous avez éventuellement appris :
 
-Autres justifications :
+Autres justifications : Le jeu n'a pas pu être télécharger à l'aide d'un executable mais les personnes présentes m'ont donné une autre mode méthode fonctionnel pour mon PC, cela peut être ma faute.Comme dis précédement je n'ai pas beaucoup appris en jouant à ce jeu. J'ai cependant appris quelques compétences pour la gestion de mon budget. 
 
 ## Présentation README.md
 
